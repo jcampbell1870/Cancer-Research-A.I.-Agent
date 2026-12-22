@@ -1,11 +1,2042 @@
 {
-  "generated_at": null,
-  "period_start": null,
-  "period_end": null,
+  "generated_at": "2026-12-22T23:12:06+00:00",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-22",
   "lookback_days": 7,
   "ai_model": null,
-  "overview": "The research agent has not run yet. Results will appear after the first weekly refresh (Mondays at 7 p.m. Eastern) or after the \"Weekly cancer research refresh\" workflow is run manually.",
-  "stats": {"total": 0, "by_type": {}, "by_category": {}, "sources_queried": []},
+  "overview": "This week the agent reviewed 27 peer-reviewed publications, 17 preprints, 16 newly registered clinical trials. Leading research themes: Immunotherapy, Targeted Therapy, Early Detection & Diagnostics. Most-studied cancers: Liver, Lung, Breast. Top-ranked finding: “Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.”.",
+  "stats": {
+    "total": 60,
+    "by_type": {
+      "publication": 27,
+      "preprint": 17,
+      "clinical_trial": 16
+    },
+    "by_category": {
+      "Immunotherapy": 21,
+      "Targeted Therapy": 20,
+      "Early Detection & Diagnostics": 15,
+      "Radiotherapy & Radiopharmaceuticals": 13,
+      "Other": 12,
+      "Cell Therapy": 3,
+      "Cancer Vaccines": 3,
+      "Gene Therapy & Editing": 1
+    },
+    "sources_queried": [
+      "PubMed",
+      "Europe PMC preprints",
+      "ClinicalTrials.gov"
+    ]
+  },
   "errors": [],
-  "findings": []
+  "findings": [
+    {
+      "id": "pubmed:43204798",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.",
+      "abstract": "PURPOSE: Radiofrequency ablation (RFA) is a curative treatment for hepatocellular carcinoma (HCC) but may be technically challenging in certain tumor locations or when lesion visibility is suboptimal. Although stereotactic body radiotherapy (SBRT) may help overcome these technical limitations, randomized evidence comparing SBRT with RFA for HCC ≤3 cm remains limited. PATIENTS AND METHODS: In this phase III, randomized, noninferiority trial, adults with unresectable primary or recurrent HCC measuring 1-3 cm were randomly assigned (1:1) to SBRT or RFA. Technical feasibility was assessed after random assignment, before treatment initiation, with a predefined crossover allowed when the assigned treatment was not feasible. The per-protocol (PP) population was the primary analytic cohort. The modified intention-to-treat population included all participants who received treatment for the target lesion. The primary end point was 2-year local progression-free survival (LPFS), evaluated using a noninferiority margin of -15%. Secondary end points included local control, intrahepatic PFS, PFS, and overall survival (OS). RESULTS: Among 178 randomized participants, crossover due to technical infeasibility occurred in 18 (20.2%) and two (2.2%) patients assigned to RFA and SBRT, respectively. A total of 170 participants comprised the PP population (RFA n = 68; SBRT n = 102). The 2-year LPFS rates were 92.0% with SBRT and 89.7% with RFA (difference, 2.3%; 90% CI, -4.8% to 10.9%), meeting the noninferiority criterion. Two-year local recurrence rates were 2.0% with SBRT and 4.4% with RFA. Two-year PFS rates were 55.6% and 51.5%, respectively (hazard ratio, 0.93 [95% CI, 0.63 to 1.39]). Two-year OS exceeded 94% in both groups. Most adverse events were grade 1 to 2, and no treatment-related deaths occurred. CONCLUSION: SBRT represents a feasible alternative locoregional therapy in small, unresectable HCC, particularly when RFA is technically infeasible.",
+      "authors": [
+        "Jung J",
+        "Kim SY",
+        "Lee SJ",
+        "Won HJ",
+        "Shin YM",
+        "Chung SW",
+        "Choi WM",
+        "Lee D",
+        "Shim JH",
+        "Kim KM",
+        "Lim YS",
+        "Lee HC",
+        "Yoon SM",
+        "Choi J"
+      ],
+      "venue": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+      "date": "2026-12-17",
+      "doi": "10.1200/JCO-26-01003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204798/",
+      "score": 15.5,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "SBRT represents a feasible alternative locoregional therapy in small, unresectable HCC, particularly when RFA is technically infeasible."
+    },
+    {
+      "id": "pubmed:43211985",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+      "abstract": "BACKGROUND: HER3-DXd is an antibody-drug conjugate consisting of a fully human monoclonal antibody to human epidermal growth factor receptor 3 (HER3) attached to a topoisomerase I inhibitor payload via a stable tetrapeptide-based cleavable linker. The global phase 3 HERTHENA-Lung02 trial evaluated HER3-DXd therapy in patients with epidermal growth factor receptor (EGFR)-mutated non-small cell lung cancer (NSCLC) who had received 1 or 2 prior lines of EGFR tyrosine kinase inhibitor. PATIENTS AND METHODS: A total of 586 patients with advanced nonsquamous NSCLC with EGFR Ex19del or EGFR L858R that had progressed on or after an approved third-generation EGFR tyrosine kinase inhibitor (1 preceding first-/second-generation inhibitor allowed) were randomized to receive HER3-DXd 5.6 mg/kg intravenously or platinum-based chemotherapy (PBC) once every 3 weeks. The primary endpoint was progression-free survival (PFS; by blinded independent central review); overall survival (OS) was the key secondary endpoint. RESULTS: A total of 570 patients were treated. HER3-DXd significantly improved PFS (HR 0.77 [95% CI 0.63-0.94], P = 0.011). Interim analysis of OS showed a median OS of 16.0 (95% CI 13.7-18.7) months with HER3-DXd vs 15.9 (95% CI 14.6-17.9) months with PBC (HR 0.98 [95% CI 0.79-1.22]). The safety profile of HER3-DXd was generally manageable and tolerable, consistent with that of previous reports. The incidence of adjudicated drug-related interstitial lung disease (ILD) in the HER3-DXd arm was 5.5%, with most events being grade 1 or 2. CONCLUSIONS: HER3-DXd showed a statistically significant improvement in PFS compared to that with PBC. However, a statistically significant difference in OS was not observed.",
+      "authors": [
+        "Passaro A",
+        "Yu HA",
+        "Lim SM",
+        "Tanaka K",
+        "Pérol M",
+        "Novello S",
+        "Dooms C",
+        "Sun JM",
+        "Kao S",
+        "Jänne PA",
+        "Reck M",
+        "Steuer C",
+        "Nishio M",
+        "Wu YL",
+        "Fan Y",
+        "Huang Y",
+        "Lin CC",
+        "Wiesweg M",
+        "Hochmair M",
+        "Fougeray R",
+        "Kudchadkar R",
+        "Kostiuk L",
+        "Truchon K",
+        "Wu JY",
+        "Mok TSK"
+      ],
+      "venue": "Annals of oncology : official journal of the European Society for Medical Oncology",
+      "date": "2026-12-18",
+      "doi": "10.1016/j.annonc.2026.12.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+      "score": 12.5,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "HER3-DXd showed a statistically significant improvement in PFS compared to that with PBC. However, a statistically significant difference in OS was not observed."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399233",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Radiologic‑Pathologic Concordance and Postoperative Outcomes Following Single‑Session DEB‑TACE versus Conventional TACE Prior to Conversion Hepatectomy for Initially Unresectable Hepatocellular Carcinoma",
+      "abstract": "Abstract Objective To compare radiologic-pathologic concordance of modified Response Evaluation Criteria in Solid Tumors (mRECIST) and postoperative survival outcomes between drug-eluting bead transarterial chemoembolization (DEB-TACE) and conventional TACE (C-TACE) in patients with initially unresectable hepatocellular carcinoma (uHCC) who underwent conversion hepatectomy after a single treatment session. Materials and Methods This retrospective study included 171 consecutive patients with initially uHCC who received single-session DEB-TACE (n = 90) or C-TACE (n = 81) followed by curative hepatectomy between Jan 2015 and Jun 2024. Propensity score matching (1:1) was performed, yielding 71 matched pairs. Radiologic response was evaluated according to mRECIST based on contrast‑enhanced CT or MRI obtained 4–6 weeks post-TACE. Pathological response of resected specimens was categorized as pathological complete response (pCR, 100% tumor‑bed necrosis/fibrosis with no viable tumor cells) or pathological major response (pMR, ≥ 90% tumor‑bed necrosis/fibrosis, including pCR). Radiologic-pathologic concordance and postoperative recurrence-free survival (RFS) and overall survival (OS) were compared between groups. Results After matching, DEB-TACE showed significantly higher rates of pMR (59.16% vs 26.76%, p ) and pCR (28.17% vs 12.68%, p = 0.022 ) than C-TACE. Radiologic complete response (CR) by mRECIST demonstrated substantial discordance with pathology: among patients achieving radiologic CR, pMR was observed in 83.9% of the DEB-TACE group but only 41.2% of the C-TACE group. Cohen’s κ showed moderate agreement (κ = 0.42) in the DEB‑TACE group and slight agreement (κ = 0.18) in the C‑TACE group for mRECIST‑pathological response concordance. DEB-TACE was associated with significantly longer median RFS (not reached vs 12.0 months, p ) and OS (not reached vs 54.0 months, p = 0.01 ). Conclusions Among patients who underwent conversion hepatectomy after single‑session TACE, DEB-TACE might yield superior pathological response and better postoperative survival than C-TACE. Importantly, mRECIST radiologic CR showed lower concordance with pathological response after C-TACE than after DEB-TACE, suggesting that reliance on imaging response alone may lead to inaccurate assessment of tumor viability, particularly after C-TACE.",
+      "authors": [
+        "Lu C",
+        "Li Q",
+        "Zhang Y",
+        "Luo C",
+        "Wu J",
+        "Luo J",
+        "Chen J"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11585430/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11585430/v1",
+      "score": 12.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "Abstract Objective To compare radiologic-pathologic concordance of modified Response Evaluation Criteria in Solid Tumors (mRECIST) and postoperative survival outcomes between drug-eluting bead transarterial chemoembolization (DEB-TACE) and conventional TACE (C-TACE) in patients with initially unresectable hepatocellular carcinoma (uHCC) who underwent conversion hepatectomy after a single treatment session."
+    },
+    {
+      "id": "pubmed:43207992",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "The BCLC-CRAFITY model as a novel efficacy predictor for hepatocellular carcinoma treated with curative radiofrequency ablation followed by adjuvant immunotherapy: A retrospective cohort study.",
+      "abstract": "BACKGROUND: There remains a clear gap in current clinical practice for biomarker-based prognostic models capable of predicting survival outcomes in patients with hepatocellular carcinoma (HCC) who undergo curative radiofrequency ablation (RFA), with or without adjuvant immunotherapy, and for guiding subsequent individualized treatment strategies. OBJECTIVES: This study aimed to evaluate the prognostic value of the C-Reactive Protein and Alpha-Fetoprotein in ImmunoTherapY (CRAFITY) score in patients with HCC treated by curative RFA, and to develop a novel prognostic model. DESIGN: A retrospective cohort study. METHODS: Clinical variables were evaluated using univariate and multivariate Cox regression analyses. A novel prognostic model was subsequently developed based on independent risk factors identified from these analyses. The predictive performance of the Barcelona Clinic Liver Cancer (BCLC) staging system, the CRAFITY score and the newly established model were compared using receiver operating characteristics (ROC) curves and calibration curves. RESULTS: A total of 274 patients were enrolled in the training cohort, and 117 patients were included in the validation cohort. Both the BCLC staging system and the CRAFITY score were identified as independent predictors of overall survival (OS). A novel predictive model, designated as the BCLC-CRAFITY score, was subsequently developed based on these independent predictors of OS. The BCLC-CRAFITY model demonstrated superior performance in predicting both OS and recurrence-free survival (RFS) compared with the BCLC staging system or the CRAFITY score alone. Notably, adjuvant therapy with immune checkpoint inhibitor plus antiangiogenic targeted agent (ICI-AA) following curative RFA did not improve RFS among HCC patients stratified into the high-risk group by the BCLC-CRAFITY model. CONCLUSIONS: The BCLC-CRAFITY model showed preliminary predictive promise; nevertheless, its clinical utility in guiding treatment decision warrants further validation through prospective studies.",
+      "authors": [
+        "Liang X",
+        "Jiang Y",
+        "Deng Y",
+        "Liu Q",
+        "Zhu S",
+        "Tang Y",
+        "Lu W",
+        "Liu X"
+      ],
+      "venue": "Therapeutic advances in medical oncology",
+      "date": "2026-11-05",
+      "doi": "10.1177/17588359261503292",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207992/",
+      "score": 12.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "The BCLC-CRAFITY model showed preliminary predictive promise; nevertheless, its clinical utility in guiding treatment decision warrants further validation through prospective studies."
+    },
+    {
+      "id": "pubmed:43194137",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Trop-2 overexpression as a prognostic marker in early triple-negative breast cancer: results from the GEICAM_CIBOMA trial.",
+      "abstract": "BACKGROUND: Trophoblast cell-surface antigen 2 (Trop-2) is a key therapeutic target in metastatic triple-negative breast cancer (TNBC), yet its prognostic significance in early-stage disease remains poorly defined. We evaluated Trop-2 expression and its clinical impact within a sub-cohort of the phase III GEICAM_CIBOMA trial (NCT00130533). FINDINGS: Trop-2 membrane expression was assessed by immunohistochemistry (H-score) in a pragmatic sub-cohort of 70 patients, representative of the trial's intention-to-treat population. High/medium (positive) Trop-2 expression (H-score ≥ 100) was observed in 74.3% of cases. Elevated Trop-2 significantly correlated with higher histological grade (p = 0.032) and reduced distant relapse risk (p = 0.031). Biologically, Trop-2-high tumors trended toward PAM50 non-basal-like subtypes (19% vs. 6%) and higher stromal TILs (≥ 50%; 21% vs. 11%). Notably, high Trop-2 expression emerged as an independent prognostic factor for improved distant relapse-free survival (DRFS; HR = 0.31, p = 0.008), disease-free survival (DFS; HR = 0.38, p = 0.022), and overall survival (OS; HR = 0.37, p = 0.031) in survival Cox multivariate models. CONCLUSIONS: In early-stage TNBC, high Trop-2 membrane expression is an independent prognostic biomarker associated with favorable clinical outcomes. Despite the inherent limitations of the sample size, the internal validity of these findings is supported by the balanced cohort and consistency across survival endpoints. These results provide a biological rationale for investigating Trop-2-directed strategies in the curative setting, although its predictive value for chemotherapy benefit requires further validation in larger prospective trials.",
+      "authors": [
+        "Rojo F",
+        "Lopez-Tarruella S",
+        "Bermejo B",
+        "Torrecillas L",
+        "Ruiz-Borrego M",
+        "Bines J",
+        "Segalla JGM",
+        "Garcia-Saenz JA",
+        "Torres R",
+        "de la Haba-Rodriguez J",
+        "Garcia-Martinez E",
+        "Gomez H",
+        "Llombart-Cussac A",
+        "de la Borbolla MR",
+        "Perez Michel L",
+        "Amenedo M",
+        "Fernandez I",
+        "Rodriguez-Lescure A",
+        "Cardenas J",
+        "Vinholes J",
+        "de Dueñas EM",
+        "Gonzalez-Cruz VI",
+        "Segui MA",
+        "Perez-Buira S",
+        "Herranz J",
+        "Rincon R",
+        "Caballero R",
+        "Barrios CH",
+        "Martin M",
+        "Guerrero-Zotano A"
+      ],
+      "venue": "Breast cancer research : BCR",
+      "date": "2026-08-28",
+      "doi": "10.1186/s13058-026-02369-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194137/",
+      "score": 11.0,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "In early-stage TNBC, high Trop-2 membrane expression is an independent prognostic biomarker associated with favorable clinical outcomes. Despite the inherent limitations of the sample size, the internal validity of these findings is supported by the balanced cohort and consistency across survival endpoints."
+    },
+    {
+      "id": "europepmc:PPR:PPR1396012",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Modulation of Tumor Hypoxia Improves Response to 90 Y Microsphere Therapy in Hepatocellular Carcinoma",
+      "abstract": "ABSTRACT Hepatocellular carcinoma (HCC) is the third leading cause of global cancer mortality, with US incidence rates tripling over the last four decades. Transarterial radioembolization (TARE) with yttrium-90 ( 90 Y) microspheres is an effective locoregional treatment for patients with intermediate or advanced stage (BCLC B or C) disease who cannot undergo curative-intent resection, ablation, or transplantation. Yet, durable outcomes remain rare. Here we demonstrate that hypoxia is a critical unaddressed driver of TARE resistance and can be pharmacologically targeted by inhibiting mitochondrial complex III using the FDA-approved drug atovaquone (AVO). Functional studies demonstrated that AVO suppresses mitochondrial respiration in HCC cell lines, while combination treatment with AVO and 90 Y-microspheres produced greater antitumor activity than either monotherapy alone in preclinical xenograft models. The enhanced tumor control was accompanied by increased tumor necrosis and radiation-induced DNA damage without significant systemic toxicity. Collectively, these findings support mitochondrial OXPHOS inhibition as a novel strategy to improve 90 Y-TARE efficacy and provide a solid foundation for further investigation into metabolic reprogramming in HCC.",
+      "authors": [
+        "Sinha A",
+        "Singh N",
+        "Need E",
+        "Shelton A",
+        "Shi S",
+        "Goel S"
+      ],
+      "venue": "bioRxiv",
+      "date": "2026-12-16",
+      "doi": "10.64898/2026.12.14.773989",
+      "url": "https://doi.org/10.64898/2026.12.14.773989",
+      "score": 10.5,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "ABSTRACT Hepatocellular carcinoma (HCC) is the third leading cause of global cancer mortality, with US incidence rates tripling over the last four decades. Transarterial radioembolization (TARE) with yttrium-90 ( 90 Y) microspheres is an effective locoregional treatment for patients with intermediate or advanced stage (BCLC B or C) disease who cannot undergo curative-intent resection, ablation, or transplantation."
+    },
+    {
+      "id": "europepmc:PPR:PPR1395126",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Non-curative endoscopic submucosal dissection for superficial esophageal squamous cell carcinoma in high-risk patients: a two-center Western retrospective observational study",
+      "abstract": "Abstract Background After non-curative endoscopic submucosal dissection (ESD) for superficial esophageal squamous cell carcinoma (SCC), esophagectomy or chemoradiotherapy (CRT) is recommended, but many patients with head and neck cancer can receive neither. We describe such patients at two Western centers. Methods We retrospectively reviewed 18 of 20 consecutive patients with non-curative ESD at two Brazilian tertiary centers (2012–2023) who received no additional treatment and were followed endoscopically. Twelve patients with upfront esophagectomy for cT1 SCC served as a descriptive reference. Overall survival was estimated by the Kaplan–Meier method and local recurrence by competing-risk cumulative incidence. Results Fourteen patients (78%) had head and neck SCC, all treated with radiotherapy; in three patients, ESD treated local failure after esophageal radiotherapy or CRT. Over a median follow-up of 27 months, local recurrence occurred in three patients (cumulative incidence 22.6% at 36 months), two of them among the four with lymphovascular invasion, and was treated with brachytherapy, esophagectomy, or repeat ESD followed by CRT. Eight patients died: three of head and neck cancer, one of lung cancer, and four of non-oncological causes. No death was attributed to esophageal cancer or the procedure. Median overall survival was 55 months (67% at 3 years). In the surgical cohort, all specimens were pN0, 90-day mortality was 17%, and 5-year overall survival was 74%. Conclusions In this small Western cohort, surveillance with salvage at recurrence was feasible after non-curative ESD when additional treatment could not be given, and mortality was dominated by competing causes. Sample size and follow-up preclude conclusions about oncologic safety.",
+      "authors": [
+        "Junior JBdC",
+        "Nobre R",
+        "Gallegos MM",
+        "Saito HHK",
+        "Sallum RAA",
+        "Shimanoe VH",
+        "Ribeiro U",
+        "Safatle-Ribeiro A",
+        "Maluf-Filho F"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-16",
+      "doi": "10.21203/rs.3.rs-11749364/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11749364/v1",
+      "score": 10.5,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Lung",
+        "Head & Neck"
+      ],
+      "summary": "Abstract Background After non-curative endoscopic submucosal dissection (ESD) for superficial esophageal squamous cell carcinoma (SCC), esophagectomy or chemoradiotherapy (CRT) is recommended, but many patients with head and neck cancer can receive neither. We describe such patients at two Western centers."
+    },
+    {
+      "id": "pubmed:43188623",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Complete Remission of Locally Advanced Orbital Cutaneous Squamous Cell Carcinoma Following Cemiplimab Therapy With Exploratory Tumor-Informed Circulating Tumor DNA Monitoring-A Case Report.",
+      "abstract": "BACKGROUND: Locally advanced cutaneous squamous cell carcinoma (cSCC) involving the orbit represents a rare but highly morbid condition. The therapeutic options remain limited. However, immune checkpoint inhibitors (ICI) have significantly improved outcomes in advanced disease. CASE: We report the case of an 87-year-old female patient with histologically confirmed well-differentiated keratinizing cSCC with orbital infiltration and osseous destruction. Following progression after local surgical treatment, systemic therapy with the PD-1 inhibitor cemiplimab resulted in complete remission. Cemiplimab was administered for approximately 18 months and discontinued at the patient's request in October 2025. Tumor-informed circulating tumor DNA (ctDNA) was not detected at follow-ups. PET-MRI in February 2026 showed no active disease, approximately four months after cessation. CONCLUSION: This case illustrates complete remission during cemiplimab treatment with exploratory post-response ctDNA non-detection. It supports further investigation of ctDNA as an adjunct to surveillance, although the safety and clinical validity of ctDNA-guided treatment discontinuation remain to be established in prospective trials.",
+      "authors": [
+        "Renzelmann A",
+        "Khandanpour C",
+        "Dzamashvili M",
+        "Younis R",
+        "Heukamp LC",
+        "Wroblewski R",
+        "Jensen P",
+        "König W",
+        "Loehr F",
+        "Li L",
+        "Raap U",
+        "Oelschläger L",
+        "Vorwerk J"
+      ],
+      "venue": "Cancer reports (Hoboken, N.J.)",
+      "date": "2026-12-15",
+      "doi": "10.1002/cnr2.70803",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188623/",
+      "score": 10.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy"
+      ],
+      "cancer_types": [],
+      "summary": "This case illustrates complete remission during cemiplimab treatment with exploratory post-response ctDNA non-detection. It supports further investigation of ctDNA as an adjunct to surveillance, although the safety and clinical validity of ctDNA-guided treatment discontinuation remain to be established in prospective trials."
+    },
+    {
+      "id": "pubmed:43219822",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Redefining R0: Margin Requirements and Prognosis of Signet-Ring Cell Carcinoma in Pelvic Exenteration.",
+      "abstract": "BACKGROUND: Pelvic exenteration (PE) remains one of the most radical procedures in colorectal surgery and the principal curative modality for locally advanced and recurrent rectal cancer, relying on achieving an R0 resection. However, signet-ring cell carcinoma (SRCC) represents a biological exception, with poor outcomes despite technically complete resections. SRCC is rare, and PE-specific oncologic evidence remains limited to small, heterogeneous series, with most \"R0\" thresholds extrapolated from conventional adenocarcinoma. METHODS: We retrospectively analysed patients undergoing PE for rectal adenocarcinoma (2009-2024), stratified into SRCC and non-SRCC groups. Kaplan-Meier analysis and Cox regression analysis were used to evaluate the impact of resection margin, neoadjuvant chemoradiotherapy, and other adverse clinicopathological factors on overall survival (OS). Disease-free survival (DFS), recurrence-free survival (RFS), and recurrence patterns were also assessed. RESULTS: SRCC was associated with inferior survival outcomes compared with non-SRCC adenocarcinoma. In non-SRCC adenocarcinoma, conventional R0 resection was associated with durable long-term survival. In contrast, in patients with SRCC, overall survival benefit was only observed when margins exceeded 5 mm. Neoadjuvant systemic therapies did not clearly overcome the adverse biology of SRCC. Recurrence analysis showed worse DFS in SRCC, with a predominant distal recurrence pattern. Lymphovascular invasion, node-positive disease, and R1/R2 margin status were strongly associated with local/pelvic recurrence across the cohort. CONCLUSIONS: While R0 resection remains the cornerstone of exenteration, SRCC redefines oncological adequacy. Margins < 5 mm might not confer the same survival benefit in SRCC as they do in conventional adenocarcinoma. These findings suggest that when curative surgery is undertaken, planning for wider clearance where feasible may be appropriate. The study underscores the need for cautious patient selection, recognition of systemic recurrence risk and multicentre validation.",
+      "authors": [
+        "Hoang MTQ",
+        "Aw DKL",
+        "Lee PJ",
+        "Carne M",
+        "Karunaratne S",
+        "Solomon MJ"
+      ],
+      "venue": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland",
+      "date": "2026-12-21",
+      "doi": "10.1111/codi.70704",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219822/",
+      "score": 9.5,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Colorectal"
+      ],
+      "summary": "While R0 resection remains the cornerstone of exenteration, SRCC redefines oncological adequacy. Margins < 5 mm might not confer the same survival benefit in SRCC as they do in conventional adenocarcinoma. These findings suggest that when curative surgery is undertaken, planning for wider clearance where feasible may be appropriate."
+    },
+    {
+      "id": "europepmc:PPR:PPR1396817",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "TACE with or without HAIC Plus First-Line Targeted-Immunotherapy for Unresectable Intermediate-Advanced Hepatocellular Carcinoma: A Target Trial Emulation Study",
+      "abstract": "Abstract Objective Using a target trial emulation design, this study evaluated the efficacy and safety of first-line transarterial chemoembolization (TACE) with or without hepatic arterial infusion chemotherapy (HAIC) plus targeted-immunotherapy (TI) [T(H)TI] versus TI alone in unresectable intermediate-advanced hepatocellular carcinoma (HCC). Materials and methods This two-center retrospective cohort enrolled 273 treatment-naive patients, assigned to T(H)TI (n = 203) or TI (n = 70). Stabilized inverse probability of treatment weighting (sIPTW) balanced baseline confounders; endpoints were overall survival (OS), progression-free survival (PFS), objective response rate (ORR), disease control rate (DCR), curative conversion rate, and adverse events (AEs); propensity score matching (PSM) and subgroup analyses tested robustness. Results After sIPTW, covariates were balanced (standardized mean differences Conclusion First-line T(H)TI prolongs survival, improves tumor response, and increases curative conversion with manageable toxicity, providing real-world evidence for unresectable intermediate-advanced HCC.",
+      "authors": [
+        "Lin S",
+        "Li C",
+        "Chen Q",
+        "Wang X",
+        "Feng Z",
+        "Pan X",
+        "Lan Y",
+        "Lin X",
+        "Su L",
+        "Fang Z"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-11999911/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11999911/v1",
+      "score": 9.5,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "Abstract Objective Using a target trial emulation design, this study evaluated the efficacy and safety of first-line transarterial chemoembolization (TACE) with or without hepatic arterial infusion chemotherapy (HAIC) plus targeted-immunotherapy (TI) [T(H)TI] versus TI alone in unresectable intermediate-advanced hepatocellular carcinoma (HCC)."
+    },
+    {
+      "id": "europepmc:PPR:PPR1396543",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Short-Course Adjuvant Tislelizumab plus Tyrosine Kinase Inhibitor Following Curative Ablation for Hepatocellular Carcinoma: A Prospective Cohort Study",
+      "abstract": "Abstract Background Patients with hepatocellular carcinoma (HCC) following curative ablation lack standard adjuvant therapy. This study assessed the efficacy and safety of a three-month adjuvant regimen of tislelizumab plus a tyrosine kinase inhibitor (TKI) in this population. Methods In this prospective, nonrandomized, parallel-controlled study, 59 patients with HCC after curative ablation received either three months of adjuvant tislelizumab plus TKI (n = 29) or active surveillance (n = 30). The prespecified primary endpoint was the 52-week tumor recurrence rate. RFS was evaluated as an exploratory outcome, with IPTW used to adjust for baseline differences. Results At 52 weeks, tumor recurrence occurred in 20.7% of patients receiving adjuvant treatment and 60.0% receiving active surveillance (RR, 0.34; 95% CI, 0.16–0.74; P = 0.003). After IPTW, the corresponding weighted recurrence rates were 21.5% and 56.8%. Exploratory RFS analyses showed an association between adjuvant treatment and longer RFS before weighting (HR, 0.43; 95% CI, 0.20–0.91) and after weighting (HR, 0.44; 95% CI, 0.20–0.97). Grade ≥ 3 adverse events occurred in 27.6% of treated patients, with no treatment-related deaths. Conclusions A three-month adjuvant regimen of tislelizumab plus TKI was associated with a lower 52-week tumor recurrence rate following curative ablation for HCC, with consistent findings in exploratory RFS analyses. Larger randomized controlled trials are warranted. Trial registration ClinicalTrials.gov, NCT06059885. Registered on 29 September 2023 retrospectively registered.",
+      "authors": [
+        "Duan X",
+        "Wang S",
+        "Yu Y",
+        "Pan S",
+        "Xiong C",
+        "Tian J",
+        "Wang J",
+        "Jia M",
+        "Li Y",
+        "Li C",
+        "Shen Y",
+        "Yang L",
+        "Liu X",
+        "Chen D",
+        "Luan J",
+        "Wang F",
+        "Meng F"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-17",
+      "doi": "10.21203/rs.3.rs-11676793/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11676793/v1",
+      "score": 9.5,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "Abstract Background Patients with hepatocellular carcinoma (HCC) following curative ablation lack standard adjuvant therapy. This study assessed the efficacy and safety of a three-month adjuvant regimen of tislelizumab plus a tyrosine kinase inhibitor (TKI) in this population."
+    },
+    {
+      "id": "pubmed:43187807",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Confirmatory factor analysis of the fear of cancer recurrence scale - 7 in patients following completion of lung cancer treatment with curative intent.",
+      "abstract": "PURPOSE: Fear of cancer recurrence (FCR) is highly prevalent among cancer survivors, highlighting the need for brief screening tools. Patients with lung cancer are particularly vulnerable to FCR because the disease carries a high risk of recurrence. The Fear of Cancer Recurrence Scale - 7 (FCR-7) has been validated in several cancer populations, but its psychometric properties have been minimally evaluated in lung cancer survivors. The present study validated the FCR-7 in U.S. patients with lung cancer. METHODS: We conducted a secondary analysis of baseline data from a randomized controlled trial of a coping skills intervention for patients with lung cancer. Participants completed the FCR-7 and measures of psychological distress, quality of life (QoL), physical symptoms, social support, and loneliness within 3 weeks of completing treatment with curative intent. Confirmatory factor analysis and structural equation modeling were used to evaluate the unidimensional structure of the FCR-7 and associations between latent FCR and psychosocial variables. RESULTS: Among participants (N = 109; M age = 68.9 years, 96% non-Hispanic White; 55% female), a single-factor model with a correlated residual between two items demonstrated acceptable fit (Δχ2(1) = 26.16, p < .001; CFI = .960; RMSEA = .126) and high composite reliability (ω = .905). Greater FCR was associated with greater psychological distress, loneliness, and physical symptoms, and lower social support and QoL (p's < .05). DISCUSSION: The FCR-7 demonstrated a unidimensional structure and strong internal reliability and construct validity in U.S. patients with lung cancer, supporting the use of FCR-7 as a brief screening tool during early survivorship. TRIAL REGISTRATION: NCT05087251 (10/01/2021).",
+      "authors": [
+        "Henley EC",
+        "Chester MA",
+        "Whitman J",
+        "Bainter S",
+        "Hall DL",
+        "Greer JA",
+        "El-Jawahri A",
+        "Penedo FJ",
+        "Temel JS",
+        "Traeger L"
+      ],
+      "venue": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+      "date": "2026-12-15",
+      "doi": "10.1007/s00520-026-11533-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187807/",
+      "score": 9.5,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "PURPOSE: Fear of cancer recurrence (FCR) is highly prevalent among cancer survivors, highlighting the need for brief screening tools. Patients with lung cancer are particularly vulnerable to FCR because the disease carries a high risk of recurrence."
+    },
+    {
+      "id": "pubmed:43222889",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Body mass index and androgen receptor pathway inhibitors in metastatic prostate cancer: Individual patient data analysis from five phase 3 randomized trials.",
+      "abstract": "PURPOSE: Androgen receptor pathway inhibitor (ARPI) in conjunction with androgen deprivation therapy (ADT) improves overall survival (OS) in metastatic androgen pathway modulation-sensitive (mAPMS) prostate cancer, but whether body mass index (BMI) modifies this benefit, and whether statin or metformin exposure explains BMI-survival associations, is unclear. METHODS: This secondary analysis pooled individual patient data from 5 phase 3 randomized clinical trials (ARASENS, TITAN, LATITUDE, ARCHES, and ARANOTE) to assess whether baseline BMI modifies the OS benefit of ARPI intensification and whether statin and metformin exposure mediates BMI-survival associations. The BMI-by-treatment interaction was estimated in a trial-stratified mixed-effects Cox model; joint mediation by statin and metformin exposure was estimated within each randomized group using the g-formula. RESULTS: Among 5301 patients, 2553 received control treatment and 2748 received ARPI intensification; 2112 died during a median (IQR) follow-up of 47 (41-54) months. The adjusted hazard ratio (HR) for death per 5-unit higher BMI was 1.07 (95% CI, 1.00-1.14) in the control group and 0.98 (95% CI, 0.91-1.05).Two-stage analyses yielded similar findings (interaction HR, 1.09; 95% CI, 0.96-1.25). Higher BMI was associated with statin and metformin exposure in both groups (all P < 0.001), but joint mediation was negligible: in the control group, the total natural indirect effect HR was 0.99 (95% CI, 0.97-1.00) and the total natural direct effect HR was 1.08 (95% CI, 1.01-1.16). After excluding LATITUDE, the indirect HR in the ARPI group was 0.98 (0.96-1.00). CONCLUSIONS: In this pooled analysis, BMI-survival associations differed directionally by treatment, but evidence that BMI modified ARPI benefit was inconclusive, and statin and metformin exposure did not meaningfully mediate the association.",
+      "authors": [
+        "Roy S",
+        "Wise D",
+        "Armstrong AJ",
+        "McKay R",
+        "Lichtman-Mikol S",
+        "Elahjji R",
+        "Basourakos S",
+        "Garcia JA",
+        "Hussain M",
+        "Barata PC",
+        "Shoag JE",
+        "Guha A",
+        "Swami U",
+        "Patel SN",
+        "Jia AY",
+        "Morgan SC",
+        "Kishan AU",
+        "Wallis CJD",
+        "Brown JR",
+        "Shore ND",
+        "Agarwal N",
+        "Fizazi K",
+        "Spratt DE",
+        "Saad F"
+      ],
+      "venue": "European journal of cancer (Oxford, England : 1990)",
+      "date": "2026-12-20",
+      "doi": "10.1016/j.ejca.2026.118247",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222889/",
+      "score": 9.0,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Prostate"
+      ],
+      "summary": "In this pooled analysis, BMI-survival associations differed directionally by treatment, but evidence that BMI modified ARPI benefit was inconclusive, and statin and metformin exposure did not meaningfully mediate the association."
+    },
+    {
+      "id": "europepmc:PPR:PPR1392958",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Association of Adjuvant Chemotherapy With Overall Survival in Stage II–III Gastric Cancer Acco rding to Mismatch Repair Status: An Exploratory Retrospective Analysis",
+      "abstract": "Abstract Objective To investigate the association of mismatch repair (MMR) status and postoperative adjuvant chemotherapy with overall survival (OS) in patients with stage II–III gastric cancer, and to assess the sensitivity of the findings to adjustment for clinicopathological confounders and to the method used to account for the timing of chemotherapy initiation. Methods We retrospectively analysed 675 patients with gastric adenocarcinoma who underwent curative gastrectomy at Tianjin Medical University General Hospital between January 2020 and December 2024. Patients were classified as having deficient mismatch repair (dMMR) or proficient mismatch repair (pMMR) according to immunohistochemical staining for MMR proteins. After propensity score matching (PSM), 117 patients were included (48 with dMMR and 69 with pMMR), of whom 112 entered the primary treatment analysis. Kaplan–Meier methods and multivariable Cox regression were used to examine the association between adjuvant chemotherapy and OS. Potential effect modification was evaluated by including an interaction term between MMR status and chemotherapy, with adjustment for age, American Joint Committee on Cancer (AJCC) stage, year of surgery, and extent of gastrectomy. Sensitivity analyses used time-dependent Cox regression and alternative approaches to stage adjustment. The proportional hazards assumption was also examined. Results The primary treatment analysis included 112 patients (46 with dMMR and 66 with pMMR), among whom 49 deaths occurred. In multivariable Cox analysis, adjuvant chemotherapy was associated with a lower risk of death in patients with pMMR (hazard ratio [HR] = 0.263, 95% confidence interval [CI]: 0.115–0.601), whereas no clear association was observed in patients with dMMR (HR = 1.098, 95% CI: 0.377–3.193). A statistically significant interaction was observed between MMR status and adjuvant chemotherapy (P = 0.039). The time-dependent Cox analysis produced similar findings (P for interaction = 0.048), although the interaction did not reach statistical significance when alternative pathological stage adjustment strategies were used (P = 0.075–0.078). Conclusions Among patients with stage II–III gastric cancer, adjuvant chemotherapy was associated with better OS in those with pMMR, whereas no clear association with a survival advantage was observed in those with dMMR. These findings suggest that the survival association of postoperative adjuvant chemotherapy may differ according to MMR status. This study provides clinical evidence for further investigation of individualized adjuvant treatment strategies based on MMR status, although the predictive value of MMR status requires confirmation in larger prospective studies.",
+      "authors": [
+        "cao f",
+        "chen b",
+        "chen q",
+        "lu l",
+        "zhao z"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-11885117/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11885117/v1",
+      "score": 9.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Gastric"
+      ],
+      "summary": "Abstract Objective To investigate the association of mismatch repair (MMR) status and postoperative adjuvant chemotherapy with overall survival (OS) in patients with stage II–III gastric cancer, and to assess the sensitivity of the findings to adjustment for clinicopathological confounders and to the method used to account for the timing of chemotherapy initiation."
+    },
+    {
+      "id": "nct:NCT07996768",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "A Multicentric Phase I/IIA Dual-targeted CD19/22 Chimeric Antigen Receptor (CAR)T-cell Therapy Clinical Trial in Adult Patients With Relapsed/Refractory CD19-positive B-cell Acute Lymphoblastic Leukemia.",
+      "abstract": "Relapsed/refractory ALL represents an area of greatest unmet medical need. Second generation autologous anti CD19 CAR-T cells have shown promising results in terms of complete remission rates and relapse-free survival (RFS). Several mechanisms have been shown to lead to the loss of CD19 antigen expression and escape of anti CD19 CAR-T cells therapy. CD22 is observed in more than 90% of BCP-ALL and is already known as an interesting target. Targeting both CD19 and CD22 with our dual CAR-T could enhance CAR-T cells activity and limit tumour escape. This phase I/IIA is a single arm, prospective, open-label study that combines (i) the continual reassessment method (CRM) dose-finding phase I design for evaluation of safety, and (ii) a single-stage phase II design for efficacy evaluation. Phase 1 dose evaluation/escalation part to define the recommended phase II dose of MB-CART2219.1 in patients aged ≥ 18 years. Dose escalation will be based on cohorts of 3 patients treated at the same dose level. The first cohort will be administered at Dose Level 1. Then, based on Bayesian actualization of DLT probabilities, each subsequent cohort will be treated at the estimated MTD over 4 dose levels, unless dose skipping. In case of DLT at Dose Level 1, the fallback dose of Dose Level 0 will be tested. Phase 2 to assess the objective clinical response with MB-CART2219.1 at day 28. After the MTD has been defined (phase I), the patients treated at this dose level will be assessed for efficacy.",
+      "authors": [
+        "Assistance Publique - Hôpitaux de Paris"
+      ],
+      "venue": "Assistance Publique - Hôpitaux de Paris",
+      "date": "2026-12-16",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT07996768",
+      "phases": [
+        "Phase 1",
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "B Cell Acute Lymphoblastic Leukemia (B-ALL)",
+        "CAR T Cell Therapy"
+      ],
+      "interventions": [
+        "CAR T cells therapy"
+      ],
+      "score": 8.5,
+      "categories": [
+        "Cell Therapy"
+      ],
+      "cancer_types": [
+        "Leukemia"
+      ],
+      "summary": "Relapsed/refractory ALL represents an area of greatest unmet medical need. Second generation autologous anti CD19 CAR-T cells have shown promising results in terms of complete remission rates and relapse-free survival (RFS). Several mechanisms have been shown to lead to the loss of CD19 antigen expression and escape of anti CD19 CAR-T cells therapy."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399266",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Stage-specific Prognostic Associations of Histological Subtypes in Stage I-III Colorectal Cancer: A Multicenter, Retrospective Study",
+      "abstract": "Abstract Background The prognostic relevance of histological classification within individual stages of colorectal cancer remains incompletely characterized. This study evaluated stage-specific associations between histological group and postoperative outcomes. Methods This multicenter, retrospective study included patients with pathological stage I–III colorectal cancer who underwent curative resection without preoperative treatment at eight institutions between April 2016 and June 2025. Patients were classified into three groups: well-differentiated or papillary adenocarcinoma; moderately differentiated adenocarcinoma; and poorly differentiated adenocarcinoma, signet-ring cell carcinoma, or mucinous adenocarcinoma. Recurrence and survival were compared within each stage. Multivariable Cox models for stages II and III included histological group, age, sex, and pathological T4 status. Results Of 3,171 patients, 244, 2,708, and 219 belonged to the respective groups. In stage III, 5-year recurrence-free survival was 70.7%, 68.7%, and 48.6%, respectively, and overall survival was 66.7%, 77.2%, and 60.0%, respectively. Compared with moderately differentiated adenocarcinoma, the combined poorly differentiated, signet-ring cell, and mucinous group showed worse recurrence-free survival (adjusted hazard ratio, 1.583; 95% confidence interval, 1.052–2.381) and overall survival (1.901; 1.189–3.040). No significant survival differences were observed among groups in stages I or II. A survival advantage of the well-differentiated/papillary group over the moderately differentiated group was not demonstrated. Conclusion The combined poorly differentiated, signet-ring cell, and mucinous group showed worse survival than moderately differentiated adenocarcinoma in stage III colorectal cancer. These findings support further evaluation of histological classification as prognostic information complementary to pathological stage.",
+      "authors": [
+        "Noda K",
+        "Nonaka T",
+        "Tominaga T",
+        "Hashimoto S",
+        "Shiraishi T",
+        "Ishii M",
+        "Hisanaga M",
+        "Oishi K",
+        "Oyama S",
+        "Matsumoto K"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11950680/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11950680/v1",
+      "score": 8.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Colorectal"
+      ],
+      "summary": "Abstract Background The prognostic relevance of histological classification within individual stages of colorectal cancer remains incompletely characterized. This study evaluated stage-specific associations between histological group and postoperative outcomes."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399246",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Is Neoadjuvant Therapy Needed for Upper Rectal Cancer? A 25-Year Propensity Score-Matched and Case-Matched Analysis of 412 Patients",
+      "abstract": "Abstract Background Whether tumours of the upper rectum (10–15 cm from the anal verge) benefit from neoadjuvant therapy is unresolved. Guidelines differ, and the randomised trials that established preoperative radiotherapy found little or no benefit above 10 cm. We compared neoadjuvant therapy with upfront surgery in upper rectal cancer after balancing stage, era and patient factors. Methods Patients who underwent resection for non-metastatic adenocarcinoma of the upper rectum between 2001 and 2026 were analysed. Patients given neoadjuvant therapy (NAT) were matched 1:2 to patients treated by upfront surgery on a propensity score (age, sex, BMI, ASA, year of surgery, cT3, cT4, clinical N+), and, as a sensitivity analysis, case-matched 1:1 on sex, cT4, clinical N, era and age within 5 years. The effect of NAT was also examined separately in low-risk (cT1–3 without mesorectal fascia involvement or extramural venous invasion on MRI) and high-risk (cT4, involved fascia or EMVI) tumours. The primary endpoint was 5-year cumulative incidence of local recurrence, with death as a competing event. Results Of 411 patients, 81 (19.7%) received NAT and 330 upfront surgery (median follow-up 118.0 months). NAT patients were more often node-positive (88.7% vs 56.1%) and cT4 (29.6% vs 15.5%); after matching (81 vs 160) all standardised differences were ≤ 0.11. NAT reduced nodal involvement ((y)pN + 52.5% vs 72.5%, p = 0.003) but rarely gave a complete response (2.5%). Five-year local recurrence was 8.5% after upfront surgery and 5.2% after NAT (HR 0.60, 0.20–1.85; p = 0.372), distant metastasis 11.5% and 14.5% (p = 0.561), DFS 75.3% and 75.5% (HR 0.83, 0.49–1.40; p = 0.486) and OS 85.8% and 78.3% (HR 1.05, 0.58–1.89; p = 0.870). Case-matching (70 pairs) and multivariable Cox regression gave the same results. In 293 low-risk tumours, 5-year local recurrence was 5.1% after upfront surgery and 6.4% after NAT (HR 1.26, 0.36–4.46), including node-positive tumours (6.1% vs 7.3%), and only 1.2% of upfront resections had a CRM ≤ 1 mm. In 70 high-risk tumours, local recurrence was 15.8% after upfront surgery and 0% after NAT (p = 0.053), and DFS 61.4% and 76.3% (HR 0.52, 0.21–1.32). Conclusion In upper rectal cancer treated by high-quality mesorectal excision, neoadjuvant therapy did not improve local control, disease-free or overall survival, despite nodal downstaging. In low-risk tumours — cT1–3 with a clear mesorectal fascia and no EMVI, whatever the nodal status — upfront surgery achieved a 5-year local recurrence of 5.1%, and NAT added nothing. Neoadjuvant therapy should be reserved for high-risk tumours (cT4, involved fascia or EMVI), the only group with a signal of benefit.",
+      "authors": [
+        "Gözkün O",
+        "Delgadillo X",
+        "Bakır B",
+        "Göksel S",
+        "Asoglu O"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11820709/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11820709/v1",
+      "score": 8.0,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Colorectal"
+      ],
+      "summary": "Abstract Background Whether tumours of the upper rectum (10–15 cm from the anal verge) benefit from neoadjuvant therapy is unresolved. Guidelines differ, and the randomised trials that established preoperative radiotherapy found little or no benefit above 10 cm. We compared neoadjuvant therapy with upfront surgery in upper rectal cancer after balancing stage, era and patient factors."
+    },
+    {
+      "id": "europepmc:PPR:PPR1398654",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Exploiting the death receptor pathway to overcome intrinsic resistance to CD19 CAR-NK cells in aggressive non-Hodgkins lymphoma",
+      "abstract": "Diffuse large cell B cell lymphoma (DLBCL) is an aggressive non-Hodgkin's lymphoma (NHL). Though most patients are cured with initial chemoimmunotherapy, approximately 30-40% are either primary refractory or relapse following an initial remission. Increasingly, CD19-targeted CAR-T cells are deployed as a second-line treatment for DLBCL, yet 5-year progression free survival is only 30-40%. While antigen loss is a well-recognized cause for relapse, in many cases treatment resistance results from tumour-intrinsic mechanisms, including dysregulated apoptotic signalling through anti-apoptotic Bcl-2 family members and the NF-κB pathway, or through overexpression of SERPINB9, leading to granzyme B resistance. We hypothesized that engineering natural killer (NK) immune effector cells to overexpress membrane bound (mb)-TRAIL, a natural ligand for the death receptors DR4/DR5, could partly overcome intrinsic resistance by directly engaging death receptors on tumour cells, enabling tumour cell killing in an antigen-independent manner. We further hypothesized that the use of small molecule inhibitors could unlock resistance within the death receptor pathway and partner well with NK cells overexpressing mb-TRAIL. As allogeneic CD19 CAR-NK cells are a promising, potential off-the-shelf alternative to CD19 CAR-T cells, we evaluated whether mb-TRAIL engineering with small molecule sensitisation of tumour cells, could enhance CD19 CAR-NK cell potency against relapsed/refractory NHL, thereby introducing a CAR-independent killing mechanism capable of overcoming resistance to CAR-mediated recognition alone, while also circumventing impaired death receptor signalling mediated resistance. Our results support mb-TRAIL-engineered CD19 CAR-NK cells with small-molecule sensitisation as a promising therapeutic strategy to overcome tumour intrinsic resistance and improve outcomes in relapsed/refractory B-cell NHL.",
+      "authors": [
+        "Kundu S",
+        "Verga JU",
+        "Durkan L",
+        "Heckman CA",
+        "Szegezdi E",
+        "O'Dwyer M"
+      ],
+      "venue": "bioRxiv",
+      "date": "2026-12-19",
+      "doi": "10.64898/2026.12.18.774194",
+      "url": "https://doi.org/10.64898/2026.12.18.774194",
+      "score": 8.0,
+      "categories": [
+        "Immunotherapy",
+        "Cell Therapy",
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Lymphoma"
+      ],
+      "summary": "Diffuse large cell B cell lymphoma (DLBCL) is an aggressive non-Hodgkin's lymphoma (NHL). Though most patients are cured with initial chemoimmunotherapy, approximately 30-40% are either primary refractory or relapse following an initial remission. Increasingly, CD19-targeted CAR-T cells are deployed as a second-line treatment for DLBCL, yet 5-year progression free survival is only 30-40%."
+    },
+    {
+      "id": "nct:NCT07996820",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Portal Vein Embolization Combined With HAIC, Tislelizumab, and Lenvatinib as Conversion Therapy for Potentially Resectable Hepatocellular Carcinoma",
+      "abstract": "This is a prospective, interventional, single-arm study evaluating whether combining portal vein embolization (PVE), hepatic arterial infusion chemotherapy (HAIC), tislelizumab (a PD-1 inhibitor), and lenvatinib (a targeted therapy) can convert initially \"potentially resectable but future liver remnant-insufficient\" hepatocellular carcinoma (HCC) into surgically resectable disease. Patients with BCLC stage A-C HCC without extrahepatic metastasis, who are technically amenable to curative-intent hepatectomy but have an insufficient future liver remnant (FLR), will be enrolled. All participants will receive PVE and HAIC concurrently, followed by HAIC every 3-4 weeks; tislelizumab 200 mg intravenously every 3 weeks; and lenvatinib 8 mg or 12 mg orally once daily (based on body weight), with temporary interruption during each HAIC administration. FLR will be reassessed 3 weeks after each HAIC; if FLR remains insufficient, HAIC plus tislelizumab and lenvatinib will be continued. The primary endpoint is conversion resection rate (CRR). Secondary endpoints include safety, disease-free survival (DFS), overall survival (OS), and objective response rate (ORR) per mRECIST.",
+      "authors": [
+        "Tongji Hospital"
+      ],
+      "venue": "Tongji Hospital",
+      "date": "2026-12-16",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT07996820",
+      "phases": [],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Hepatocellular Carcinoma"
+      ],
+      "interventions": [
+        "Portal vein embolization",
+        "Hepatic Arterial Infusion Chemotherapy",
+        "Tislelizumab",
+        "Lenvatinib"
+      ],
+      "score": 8.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "This is a prospective, interventional, single-arm study evaluating whether combining portal vein embolization (PVE), hepatic arterial infusion chemotherapy (HAIC), tislelizumab (a PD-1 inhibitor), and lenvatinib (a targeted therapy) can convert initially \"potentially resectable but future liver remnant-insufficient\" hepatocellular carcinoma (HCC) into surgically resectable disease."
+    },
+    {
+      "id": "pubmed:43190348",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Surveillance Gaps and Outcomes in Alcohol-Associated Hepatocellular Carcinoma: A Multicenter Australian Cohort Study.",
+      "abstract": "BACKGROUND AND AIMS: Alcohol-associated liver disease (ALD) is a leading cause of hepatocellular carcinoma (HCC), but contemporary data on alcohol-associated HCC (AL-HCC) remain limited. Its impact on HCC detection, diagnosis, treatment, and survival relative to other etiologies remains uncertain. We examined this in a multicenter cohort. METHODS: We included HCC cases managed across eight tertiary healthcare networks in Greater Melbourne during 2018-2022, with follow-up to 31 October 2023. ALD was clinician diagnosed. The primary outcome was overall survival; secondary outcomes were cirrhosis recognition, surveillance, and treatment. RESULTS: Among 1194 cases, 453 (37.9%) had AL-HCC. Patients with AL-HCC had shorter overall survival than those with other HCC etiologies (median 3.23 years [95% CI 2.47-4.44] vs. 4.98 years [4.00-not estimable]; log-rank p = 0.008). The unadjusted mortality association attenuated after adjustment for age, tumor stage, hepatic reserve, performance status, and smoking (adjusted hazard ratio 1.15, 95% confidence interval 0.95-1.39; p = 0.163). AL-HCC was associated with lower surveillance enrollment among patients with a recognized indication (55.2% vs. 64.6%; p = 0.024), fewer surveillance-detected cancers in this subgroup (49.0% vs. 62.4%; p < 0.001), more Child-Pugh B/C disease (47.4% vs. 29.7%) and intermediate-to-terminal tumor stage (59.4% vs. 48.2%; both p < 0.001), and fewer potentially curative recommendations (30.0% vs. 38.6%; p = 0.003). CONCLUSIONS: AL-HCC comprised 37.9% of incident HCC and was characterized by low surveillance uptake, poorer hepatic reserve, and later-stage diagnosis. The association between AL-HCC and poorer survival attenuated after adjustment for clinical factors. These findings support evaluating approaches to strengthen surveillance pathways and integrated hepatology care in primary care and addiction medicine.",
+      "authors": [
+        "Phan T",
+        "Flores E",
+        "Moussa D",
+        "MacIsaac M",
+        "Hong T",
+        "Roberts S",
+        "Majeed A",
+        "Sawhney R",
+        "Valaydon Z",
+        "Ryan M",
+        "Sinclair M",
+        "Mishra G",
+        "Lewis D",
+        "Sood S",
+        "Kemp W",
+        "Bonomo Y",
+        "Pastor A",
+        "Livingston M",
+        "Dietze P",
+        "Holmes J",
+        "Thompson AJ",
+        "Howell J"
+      ],
+      "venue": "Journal of gastroenterology and hepatology",
+      "date": "2026-12-15",
+      "doi": "10.1111/jgh.70913",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190348/",
+      "score": 8.0,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "AL-HCC comprised 37.9% of incident HCC and was characterized by low surveillance uptake, poorer hepatic reserve, and later-stage diagnosis. The association between AL-HCC and poorer survival attenuated after adjustment for clinical factors. These findings support evaluating approaches to strengthen surveillance pathways and integrated hepatology care in primary care and addiction medicine."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399871",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "A multicentre, open-label, single-arm, investigator-initiated Phase II trial of TM5614 in combination with gemcitabine and nab-paclitaxel for metastatic or recurrent pancreatic cancer: a study protocol",
+      "abstract": "Abstract Background Pancreatic cancer (PC) has a poor prognosis, and treatment options remain limited for patients with metastatic or recurrent disease. Gemcitabine plus nab-paclitaxel (GnP) is an established chemotherapy regimen for advanced PC; however, treatment resistance remains a major clinical challenge. Plasminogen activator inhibitor-1 (PAI-1) is increasingly recognized as a regulator of the tumour microenvironment (TME) and has been implicated in cancer progression and therapeutic resistance. TM5614 is a novel oral small-molecule PAI-1 inhibitor that may modulate the TME and enhance the antitumour activity of chemotherapy. Preclinical evidence supporting the therapeutic potential of PAI-1 inhibition, together with clinical experience with TM5614, provides a rationale for evaluating TM5614 in combination with GnP in patients with metastatic or recurrent PC. Methods This is a multicentre, open-label, single-arm, investigator-initiated Phase II trial evaluating TM5614 in combination with GnP in patients with metastatic or recurrent PC. Fifty patients will be enrolled at three institutions in Japan. TM5614 will be administered orally once daily in combination with intravenous GnP for up to 48 weeks. The primary endpoint is objective response rate within 48 weeks after initiation of protocol treatment, assessed according to Response Evaluation Criteria in Solid Tumors version 1.1 by blinded independent central review. Secondary endpoints include progression-free survival, overall survival, disease control rate, and safety. Discussion This trial will investigate whether pharmacological inhibition of PAI-1 with TM5614 can enhance the antitumour activity of GnP in patients with metastatic or recurrent PC. The study may provide initial clinical evidence supporting TME modulation as a therapeutic strategy for overcoming resistance to chemotherapy in PC and inform subsequent clinical and translational development of PAI-1-targeted therapy. Trial registration Japan Registry of Clinical Trials (jRCT), jRCT2021260008. Registered 31 July 2026.",
+      "authors": [
+        "Shimura M",
+        "Mizuma M",
+        "Kobayashi S",
+        "Ando M",
+        "Kashiwagi R",
+        "Umino Y",
+        "Sato H",
+        "Taniguchi H",
+        "Inoue K",
+        "Aoki S",
+        "Iseki M",
+        "Douchi D",
+        "Miura T",
+        "Maeda S",
+        "Morizane C",
+        "Ueno M",
+        "Miyata T",
+        "Unno M"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11108885/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11108885/v1",
+      "score": 7.75,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Pancreatic"
+      ],
+      "summary": "Abstract Background Pancreatic cancer (PC) has a poor prognosis, and treatment options remain limited for patients with metastatic or recurrent disease. Gemcitabine plus nab-paclitaxel (GnP) is an established chemotherapy regimen for advanced PC; however, treatment resistance remains a major clinical challenge."
+    },
+    {
+      "id": "nct:NCT08008000",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Combined Ablation, Vertebroplasty and Stereotactic Radiotherapy for Prevention of Pathological Fractures and Tumor Epiduritis",
+      "abstract": "Spinal metastases, which are common in solid tumours (breast, prostate, lung, kidney), can cause intractable pain, pathological fractures and spinal cord or nerve root compression. These skeletal complications significantly impair quality of life, independence and survival. In patients with oligometastatic disease (≤5 metastases) or oligoprogressive disease (localised progression whilst on effective treatment), an aggressive local approach may aim for prolonged, or even curative, control. The occurrence of such an event leads to severe pain, loss of independence, delays in or contraindications to treatment, the need for palliative care, psychological distress and a deterioration in general health. Stereotactic radiotherapy is the standard of care: it is readily available, non-invasive, and achieves local control in 80-90 per cent of cases at one year. Its limitations include post-radiation fractures in 10-30 per cent of cases and incomplete pain relief in approximately 30 per cent of patients. Percutaneous thermal ablation combined with vertebroplasty offers additional benefits: rapid pain relief, immediate mechanical stabilisation preventing the risk of fracture, a tumour control rate of approximately 80 per cent at two years, the possibility of biopsy, and efficacy against radiation-resistant tumours. Preliminary data suggest that the combination of ablathermy and radiotherapy enhances pain relief without increasing morbidity. Furthermore, the additive effect of these two treatments, which have a potential anti-tumour effect, could significantly improve the rate of local tumour control. Finally, the addition of bone consolidation via vertebroplasty prior to radiotherapy would help to reduce the rate of post-radiotherapy fractures and improve pain relief. Thus, the proactive prevention of vertebral skeletal events is essential for preserving quality of life, maintaining treatment options and improving survival. The combination of ablathermy, vertebroplasty and stereotaxy appears to be an optimal option, integrating tumour control, pain relief and stabilisation, whilst minimising the main complication of stereotaxy (post-radiotherapy fracture) as well as the risk of tumour-induced epiduritis.",
+      "authors": [
+        "University Hospital, Strasbourg, France"
+      ],
+      "venue": "University Hospital, Strasbourg, France",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08008000",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Fracture",
+        "Epiduritis",
+        "Solid Cancer",
+        "Spinal Metastases"
+      ],
+      "interventions": [
+        "Combined treatment"
+      ],
+      "score": 7.5,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Breast",
+        "Lung",
+        "Prostate",
+        "Kidney"
+      ],
+      "summary": "Spinal metastases, which are common in solid tumours (breast, prostate, lung, kidney), can cause intractable pain, pathological fractures and spinal cord or nerve root compression. These skeletal complications significantly impair quality of life, independence and survival."
+    },
+    {
+      "id": "nct:NCT07998107",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Sacituzumab Tirumotecan Combined With Bevacizumab Versus Investigator's Choice Single-agent Chemotherapy Combined With Bevacizumab in the Treatment of Advanced Platinum-resistant Recurrent Ovarian Cancer: a Randomized, Open-label, Controlled Clinical Study",
+      "abstract": "This is a Phase II, prospective, randomized, open-label, multicenter clinical study. The purpose of this study is to evaluate the efficacy and safety of Sacituzumab tirumotecan combined with Bevacizumab compared with Investigator's choice of single-agent chemotherapy combined with Bevacizumab in patients with advanced platinum-resistant recurrent ovarian cancer (including epithelial ovarian cancer, fallopian tube cancer, and primary peritoneal cancer). Approximately 144 participants will be enrolled. Participants will be randomly assigned in a 1:1 ratio to receive either the experimental treatment (Sacituzumab tirumotecan plus Bevacizumab) or the control treatment (Investigator's choice of single-agent chemotherapy plus Bevacizumab). The primary objective is to compare the Objective Response Rate (ORR) between the two groups. Secondary objectives include comparing Progression-Free Survival (PFS), Overall Survival (OS), Disease Control Rate (DCR), Duration of Response (DOR), safety, and tolerability. Participants will receive study treatment until disease progression, unacceptable toxicity, or other protocol-specified reasons.",
+      "authors": [
+        "Tongji Hospital"
+      ],
+      "venue": "Tongji Hospital",
+      "date": "2026-12-16",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT07998107",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Platinum-resistant Recurrent Ovarian Cancer (PROC)"
+      ],
+      "interventions": [
+        "Sacituzumab Tirumotecan",
+        "Bevacizumab",
+        "Investigator's choice single-agent chemotherapy"
+      ],
+      "score": 7.5,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Ovarian"
+      ],
+      "summary": "This is a Phase II, prospective, randomized, open-label, multicenter clinical study."
+    },
+    {
+      "id": "pubmed:43198753",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "SUPR-3D: Volumetric Modulated Arc Therapy vs. Simple Unplanned Palliative Radiotherapy for Bone Metastases: A Phase III Randomized Trial.",
+      "abstract": "PURPOSE: Volumetric modulated arc therapy (VMAT) can reduce bowel dose compared with simple unplanned palliative radiotherapy (SUPR), but whether this improves patient-reported outcomes is uncertain. We tested whether VMAT improves radiation-induced nausea and vomiting (RINV)-related quality of life (QoL) compared with SUPR in patients receiving palliative radiotherapy for bone metastases involving the lower spine or pelvis. METHODS AND MATERIALS: SUPR-3D was a multicenter randomized clinical trial conducted at 5 Canadian cancer centers from 2019 to 2026. Patients were randomized 1:1 to VMAT or SUPR, stratified by dose, 8 Gy in 1 fraction versus 20 Gy in 5 fractions. All patients received 5-HT3 receptor antagonist prophylaxis. The primary outcome was day 5 RINV-related QoL measured using the Functional Living Index, Emesis (FLIE) total score, with lower scores indicating less RINV burden. Planned accrual was 250 patients; the trial closed early following a blinded futility assessment. RESULTS: Among 160 randomized patients, mean (SD) age was 68.3 (10.4) years, 73 patients (45.6%) were female, and 116 (73.0%) completed the study per protocol. Day 5 FLIE total scores did not differ significantly between VMAT and SUPR among patients with available primary endpoint data (112.1 [22.5] vs. 116.1 [16.1]; P=0.31). FLIE nausea scores (54.8 [12.3] vs. 56.0 [10.8]; P=0.59) and vomiting scores (P=0.14) also did not differ significantly. Grade 3 or higher adverse events occurred in 23.8% versus 21.3% of patients, respectively (P=.71). At 2 weeks, fatigue severity favored VMAT, but this difference was not sustained at 4 weeks. CONCLUSIONS: VMAT did not significantly improve RINV-related QoL compared with SUPR in patients receiving palliative radiotherapy with standardized antiemetic prophylaxis. These findings do not support routine VMAT for RINV prevention alone, but do not argue against VMAT when conformal planning is already efficient or clinically preferred. CLINICALTRIALS: gov: NCT03694015.",
+      "authors": [
+        "Olson R",
+        "Warner A",
+        "Chng N",
+        "Abraham H",
+        "Mathews L",
+        "Grahame S",
+        "Lefresne S",
+        "Millar BA",
+        "Laba JM",
+        "Matthews Q",
+        "Nguyen TK",
+        "Raman S",
+        "Ye A",
+        "Valev B",
+        "McKenze M",
+        "Carolan H",
+        "Louie AV",
+        "Tyldesley S",
+        "Palma DA",
+        "Schellenberg D"
+      ],
+      "venue": "International journal of radiation oncology, biology, physics",
+      "date": "2026-12-16",
+      "doi": "10.1016/j.ijrobp.2026.12.009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198753/",
+      "score": 7.0,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [],
+      "summary": "VMAT did not significantly improve RINV-related QoL compared with SUPR in patients receiving palliative radiotherapy with standardized antiemetic prophylaxis. These findings do not support routine VMAT for RINV prevention alone, but do not argue against VMAT when conformal planning is already efficient or clinically preferred. CLINICALTRIALS: gov: NCT03694015."
+    },
+    {
+      "id": "pubmed:43191711",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Mortality after radical prostatectomy and radiotherapy for non-metastatic prostate cancer: A population-based cohort study.",
+      "abstract": "PURPOSE: Radical prostatectomy and radiotherapy are established curative-intent treatments for non-metastatic prostate cancer, yet their comparative effectiveness remains uncertain from randomized controlled trials and observational studies. This study compared prostate cancer-specific mortality following immediate radical prostatectomy and radiotherapy, stratified by age, risk group, and neoadjuvant hormonal therapy use. MATERIALS AND METHODS: We conducted a population-based cohort study including all men (n=17,778) with non-metastatic prostate cancer treated curatively in Stockholm between July 2005 and December 2023. Treatment exposure was defined as first-line radical prostatectomy or radiotherapy. Prostate cancer-specific mortality was the outcome. Cumulative incidence functions (CIF) were estimated using flexible parametric confounder-adjusted competing risk models, considering stratifications by European Association of Urology risk group, age, and neoadjuvant hormonal therapy use. Sensitivity analyses addressed salvage therapy and treatment periods. RESULTS: At 18-years follow-up, prostate cancer-specific mortality risk following curative therapy was low (CIF 3.2%; 95%CI 2.7%-3.8%). Radical prostatectomy had more favorable prostate cancer-specific mortality compared to radiotherapy (risk difference (RD) 3.0%; 1.9%-4.2%), with larger absolute differences observed in older men aged 70-79 (RD 6.8%; 3.7%-9.9%), and those with high-risk locally advanced disease (RD 11.8%; 5.1%-18.6%), while we did not observe a difference in men <60 years. Neoadjuvant hormonal therapy was associated with lower prostate cancer-specific mortality among men receiving radiotherapy, while still favoring radical prostatectomy. Risk differences between treatment modalities were smaller in 2013-2023. CONCLUSIONS: Prostate cancer-specific mortality after curative-intent treatment was low, and surgery was associated with lower prostate cancer-specific mortality compared to radiotherapy, but mortality difference seemed to decrease in recent years. The reduced risk of prostate cancer-specific mortality after surgery was largest among men with high-risk disease.",
+      "authors": [
+        "Abbadi A",
+        "Arnold N",
+        "Falagario UG",
+        "Akre O",
+        "Lantz A",
+        "Discacciati A",
+        "Mariaz M",
+        "Camilloni A",
+        "Micoli C",
+        "Grönberg H",
+        "Wiklund P",
+        "Crippa A",
+        "Nordström T",
+        "Aly M"
+      ],
+      "venue": "The Journal of urology",
+      "date": "2026-12-15",
+      "doi": "10.1097/JU.0000000000005436",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191711/",
+      "score": 7.0,
+      "categories": [
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Prostate"
+      ],
+      "summary": "Prostate cancer-specific mortality after curative-intent treatment was low, and surgery was associated with lower prostate cancer-specific mortality compared to radiotherapy, but mortality difference seemed to decrease in recent years. The reduced risk of prostate cancer-specific mortality after surgery was largest among men with high-risk disease."
+    },
+    {
+      "id": "pubmed:43225330",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Prognostic and Predictive Value of BCKDK Protein Expression in Breast Cancer Patients Receiving Neoadjuvant Therapy.",
+      "abstract": "BACKGROUND AND OBJECTIVE: Accurate prediction of pathological complete response (pCR) after neoadjuvant therapy (NAT) remains challenging in breast cancer. Branched-chain α-keto acid dehydrogenase kinase (BCKDK) has been implicated in breast cancer biology, but its protein-level predictive value in the NAT setting remains unclear. This study aimed to evaluate whether pretreatment BCKDK protein expression is associated with NAT response and survival outcomes in breast cancer. METHODS: This single-center retrospective study included 75 patients with breast cancer who received NAT. BCKDK protein expression was assessed by immunohistochemistry in pretreatment core biopsy specimens. Associations between BCKDK expression and pCR were evaluated using logistic regression, and a nomogram was constructed. The association between BCKDK mRNA expression and overall survival was explored using the Kaplan-Meier Plotter database. RESULTS: Among 75 patients, 26 achieved pCR. High BCKDK expression was associated with a lower pCR rate than low expression (12.2% vs. 61.8%) and remained independently associated with pCR after adjustment for clinicopathological factors (OR = 0.17, 95% CI: 0.03-0.93; p = 0.040). A similar association was observed in the hormone receptor-positive subgroup. The nomogram showed an apparent AUC of 0.90. Public database analysis suggested an exploratory association between high BCKDK mRNA expression and improved 5-year overall survival. CONCLUSIONS: High pretreatment BCKDK protein expression was associated with reduced pCR after NAT, suggesting that BCKDK may be a candidate predictive biomarker requiring external validation.",
+      "authors": [
+        "Liu H",
+        "Yuan P",
+        "Zhang D",
+        "Shi D",
+        "Yu D",
+        "Xiong J",
+        "Zhou X",
+        "Zhang A",
+        "Jiang Y",
+        "Quan C",
+        "Wu Z",
+        "Yuan Y",
+        "Xie N"
+      ],
+      "venue": "Oncology research",
+      "date": "2026-12-11",
+      "doi": "10.32604/or.2026.075043",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225330/",
+      "score": 7.0,
+      "categories": [
+        "Cancer Vaccines",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "High pretreatment BCKDK protein expression was associated with reduced pCR after NAT, suggesting that BCKDK may be a candidate predictive biomarker requiring external validation."
+    },
+    {
+      "id": "nct:NCT08008325",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "A Prospective, Multicenter Phase II Clinical Trial of Double-dose Firmonertinib as First-line Therapy for NSCLC With EGFR-sensitizing Mutations and Concurrent Tumor Suppressor Gene Co-mutations",
+      "abstract": "This study is to evaluate the efficacy and safety of firmonertinib 160 mg QD as first-line treatment in patients with advanced non-small cell lung cancer (NSCLC) with EGFR sensitizing mutations (exon 19 deletion or L858R) and tumor suppressor gene co-mutations. This is a prospective, multicenter, open-label, single-arm phase II study. Patients will receive firmonertinib 160 mg QD until disease progression, unacceptable toxicity, withdrawal of consent, or investigator decision. The primary endpoint is progression-free survival assessed by the investigator according to RECIST 1.1. Secondary endpoints include objective response rate, disease control rate, duration of response, 18-month progression-free survival rate, overall survival, and safety. Adverse events will be graded according to CTCAE 6.0.",
+      "authors": [
+        "Peking University Cancer Hospital & Institute"
+      ],
+      "venue": "Peking University Cancer Hospital & Institute",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08008325",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "NSCLC"
+      ],
+      "interventions": [
+        "firmonertinib 160 mg QD"
+      ],
+      "score": 6.75,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "This study is to evaluate the efficacy and safety of firmonertinib 160 mg QD as first-line treatment in patients with advanced non-small cell lung cancer (NSCLC) with EGFR sensitizing mutations (exon 19 deletion or L858R) and tumor suppressor gene co-mutations. This is a prospective, multicenter, open-label, single-arm phase II study."
+    },
+    {
+      "id": "pubmed:43224845",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Patterns of Cancer Care Disparities in Patients With Disabilities and Hepatocellular Carcinoma: A Nationwide Cohort Study.",
+      "abstract": "BACKGROUND AND AIMS: Individuals with disabilities face disparities across cancer care, but their extent in hepatocellular carcinoma (HCC) remains unclear. We evaluated stage at diagnosis, treatment and survival by disability status, severity and type. METHODS: This nationwide cohort study included newly diagnosed HCC patients between 2012 and 2019 in the Korean K-CURE database, which links the national cancer registry, health insurance claims, disability registration and mortality records; follow-up extended through December 2022. Multivariable logistic/Cox-regression models were used to estimate adjusted odds ratio (aOR), adjusted HR (aHR) and 95% confidence interval (CI). RESULTS: Of 20 717 patients, 3006 (14.5%) had registered disabilities. Stage distribution was similar between groups, but patients with disabilities were more likely to remain untreated (aOR 1.23 [95% CI 1.12-1.36]). Disparities in receipt of no treatment were pronounced among patients with severe (aOR 1.87 [95% CI 1.61-2.19]) and brain (aOR 2.44 [95% CI 1.88-3.18]) disability and among patients aged ≥ 65 years (aOR 1.32 [95% CI 1.16-1.50]). Median survival was 26.2 versus 34.2 months, with higher all-cause (aHR 1.13 [95% CI 1.07-1.18]) and HCC-specific (aHR 1.09 [95% CI 1.04-1.15]) mortality; associations were strongest for severe and brain disability and were consistent in competing-risk analyses. Among patients with localized disease, severe disability remained associated with less curative treatment and poorer survival. CONCLUSIONS: Patients with disabilities, especially severe or brain disability, experienced substantial disparities across HCC care. Further studies are needed to determine the extent to which these differences reflect barriers to care vs. clinically appropriate treatment decisions.",
+      "authors": [
+        "Shin G",
+        "Lee HA",
+        "Kim BK"
+      ],
+      "venue": "Liver international : official journal of the International Association for the Study of the Liver",
+      "date": "2026-12-22",
+      "doi": "10.1111/liv.71040",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224845/",
+      "score": 6.0,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Brain",
+        "Liver"
+      ],
+      "summary": "Patients with disabilities, especially severe or brain disability, experienced substantial disparities across HCC care. Further studies are needed to determine the extent to which these differences reflect barriers to care vs. clinically appropriate treatment decisions."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399154",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Three-Dimensional CT-Based Recurrence Risk Stratification After Segmentectomy for Non-Small Cell Lung Cancer",
+      "abstract": "Abstract Background Three-dimensional computed tomography (3D-CT) may provide quantitative information on tumor heterogeneity not fully captured by conventional two-dimensional CT (2D-CT). We investigated whether 3D-CT parameters improve recurrence risk stratification after anatomical segmentectomy for non-small cell lung cancer (NSCLC) according to tumor morphology on preoperative 2D-CT. Methods We retrospectively analyzed 226 patients with NSCLC who underwent curative-intent anatomical segmentectomy between 2012 and 2023. According to the preoperative consolidation-to-tumor ratio, 115 patients were classified into the non-pure-solid (nPS) group and 111 into the pure-solid (PS) group. Associations of two-dimensional mean CT attenuation (2D-mCT), three-dimensional mean CT attenuation (3D-mCT), solid volume percentage, and maximum standardized uptake value with recurrence-free survival were evaluated using Cox proportional hazards models. Four separate multivariable models incorporating sex and one imaging parameter were constructed for each group. Model discrimination and fit were assessed using the concordance index (C-index) and Akaike information criterion (AIC). Results Postoperative recurrence occurred in 8 patients in the nPS group and 30 in the PS group. In the nPS group, 2D-mCT, 3D-mCT, solid volume percentage, and maximum standardized uptake value were significantly associated with recurrence-free survival in univariable analyses. In multivariable analyses, 3D-mCT remained significantly associated with recurrence-free survival (hazard ratio [HR], 1.28 per 10-Hounsfield unit increase; 95% confidence interval [CI], 1.10–1.48; P = 0.001) and showed the highest C-index (0.79) and lowest AIC (41.2). In the PS group, solid volume percentage and maximum standardized uptake value were significantly associated with recurrence-free survival in univariable analyses. In multivariable analyses, 3D-mCT, solid volume percentage, and maximum standardized uptake value were significantly associated with recurrence-free survival. Solid volume percentage showed the highest C-index (0.82) and lowest AIC (25.6), with an HR of 1.31 per 10% increase (95% CI, 1.13–1.52; P",
+      "authors": [
+        "Tamura M",
+        "Sakai T",
+        "Furukawa N",
+        "Bunno Y",
+        "Yamamoto M",
+        "Miyazaki R",
+        "Okada H"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11158067/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11158067/v1",
+      "score": 6.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "Abstract Background Three-dimensional computed tomography (3D-CT) may provide quantitative information on tumor heterogeneity not fully captured by conventional two-dimensional CT (2D-CT). We investigated whether 3D-CT parameters improve recurrence risk stratification after anatomical segmentectomy for non-small cell lung cancer (NSCLC) according to tumor morphology on preoperative 2D-CT."
+    },
+    {
+      "id": "pubmed:43216817",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "GTV expert response: a plan-based approach to induction therapy in bulky unresectable EGFR-mutated stage III NSCLC.",
+      "abstract": "A compromised definitive chemoradiotherapy (CRT) plan may provide a stronger rationale for induction therapy than tumour bulk alone in unresectable EGFR-mutated stage III non-small cell lung cancer. Definitive platinum-based CRT followed by osimertinib is the current evidence-based standard, while it remains unclear whether adding induction osimertinib before CRT provides additional benefit. Early studies suggest that induction EGFR-targeted therapy can reduce tumour volumes and thoracic organ-at-risk exposure, but anatomical regression does not invariably improve dosimetry. These studies have not prospectively selected patients based on an unacceptable optimised baseline radiotherapy plan. We propose a plan-based selection strategy: document clinically relevant target underdosage due to organ-of-interest constraints before induction and replan after a predefined interval to assess whether adequate target coverage at the prescribed curative dose is achievable. Baseline imaging and pre-induction disease extent should inform subsequent target delineation. Tumour bulk alone does not establish a rationale for treatment intensification, and the potential clinical value of induction should be judged by whether it enables definitive CRT that was not feasible at baseline.",
+      "authors": [
+        "van Rossum PSN",
+        "Hashemi S",
+        "Schneiders FL"
+      ],
+      "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+      "date": "2026-12-19",
+      "doi": "10.1016/j.radonc.2026.111860",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216817/",
+      "score": 6.0,
+      "categories": [
+        "Targeted Therapy",
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "A compromised definitive chemoradiotherapy (CRT) plan may provide a stronger rationale for induction therapy than tumour bulk alone in unresectable EGFR-mutated stage III non-small cell lung cancer. Definitive platinum-based CRT followed by osimertinib is the current evidence-based standard, while it remains unclear whether adding induction osimertinib before CRT provides additional benefit."
+    },
+    {
+      "id": "europepmc:PPR:PPR1397867",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Systematic dependency mapping identifies novel gene dependencies and clinically tractable targets in small cell lung cancer",
+      "abstract": "Small cell lung cancer (SCLC) is a devastating neuroendocrine tumor of the lung that accounts for approximately 15% of all lung malignancies. Due to its highly proliferative nature, early and widespread metastatic potential and recalcitrant features, the 5-year overall survival for patients diagnosed with extensive stage SCLC (ES-SCLC) remains below 10%. The addition of immunotherapies to mainstay frontline platinum-based chemotherapy has improved overall survival, with 10-15% of patients exhibiting durable long-term benefits. Recently, DLL3-directed bispecific T cell engagers have extended survival in the maintenance and relapsed setting. Despite these important clinical advances, effective therapeutic treatments still lack for the majority of patients diagnosed with SCLC. Unlike lung adenocarcinoma (LUAD) which harbors actionable oncogenic mutations such as EGFR and KRAS, SCLC is a tumor type that is driven by biallelic loss of the tumor suppressor genes RB1 and TP53, mutations in genes that encode for epigenetic regulators (ERs), NOTCH receptors, cell cycle regulators and amplification and/or overexpression of both oncogenic and lineage specific transcription factors (TFs), none of which are currently targetable with clinical grade inhibitors. While functional genomic and drug screens have yielded novel therapeutic targets, genome-wide efforts have profiled a modest number of SCLC models. Thus, to date, no comprehensive cataloging of gene dependencies for pan-SCLC, genotype and/or transcriptional subtypes has been performed. Here, by mining two of the largest CRISPR-Cas9 screen and analytical datasets spanning thousands of cancer cell lines (Broad and Sanger institutes), we identify known and uncover novel lineage specific, genetic and transcriptional subset gene dependencies and therapeutic targets. The SCLC dependencies can be categorized into several modules: the SCF-SKP2 and neddylation axis, E2F-driven DNA replication, de novo purine and folate metabolism, the mevalonate pathway, and a pronounced and graded requirement for mitochondrial translation and oxidative phosphorylation. Conversely, SCLC is uncoupled from receptor tyrosine kinase, PI3K-AKT-mTOR and adhesion signaling to a degree not seen in other lineages. To identify SCLC-specific vulnerabilities, we further compared SCLC with neuroblastoma and with other neuroendocrine carcinomas. These analyses revealed core set of dependencies shared across neuroendocrine tumors regardless of the cell of origin, for example ASCL1, FDPS and SDHC, and dependencies restricted to SCLC, among them SKP2, E2F3, MAT2A and IPPK. Analysis at the level of individual models shows that the mitochondrial requirement is present across all transcriptional subtypes but more pronounced in POU2F3+ SCLC cell lines and that MYC-family (MYC, MYCL, MYCN) amplification defines a selective requirement for HOPS-complex endolysosomal trafficking. Finally, a covariate-shift transfer-learning framework for synthetic lethal interactions (SLIs) prediction independently recovered CCNE2, SKP2 and E2F3 as partners of RB1 loss, converging on the same displaced cell-cycle requirement, and nominated DNAJC19 as synthetic lethal with low expression of its paralog DNAJC15. Collectively these analyses provide a cross-validated catalog of pan-SCLC, neuroendocrine-shared, subtype and genotype selective dependencies and nominate several targets with existing clinical grade inhibitors. Functional validation in cell based and preclinical models coupled with mechanistic studies will determine the viable nature of such targets, reveal novel biology and pave the way for novel therapeutic strategies.",
+      "authors": [
+        "Goel A",
+        "Augert A"
+      ],
+      "venue": "bioRxiv",
+      "date": "2026-12-18",
+      "doi": "10.64898/2026.12.11.773388",
+      "url": "https://doi.org/10.64898/2026.12.11.773388",
+      "score": 6.0,
+      "categories": [
+        "Immunotherapy",
+        "Gene Therapy & Editing",
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Lung",
+        "Pediatric"
+      ],
+      "summary": "Small cell lung cancer (SCLC) is a devastating neuroendocrine tumor of the lung that accounts for approximately 15% of all lung malignancies. Due to its highly proliferative nature, early and widespread metastatic potential and recalcitrant features, the 5-year overall survival for patients diagnosed with extensive stage SCLC (ES-SCLC) remains below 10%."
+    },
+    {
+      "id": "pubmed:43204472",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Tumor-Informed ctDNA in Gastrointestinal Cancers Review: Promise and Pitfalls.",
+      "abstract": "Gastrointestinal malignancies remain a leading cause of cancer-related mortality in the United States. Despite curative-intent treatment, some patients experience recurrence due to micrometastatic disease that is undetectable by conventional imaging. Tumor-informed circulating tumor DNA (ctDNA) is a blood-based assay that leverages tumor-specific mutations identified in the primary tumor to detect corresponding variants in peripheral blood, thereby serving as a surrogate marker for minimal residual disease (MRD). Across gastrointestinal malignancies, the prognostic value of tumor-informed ctDNA is well established. Detectable ctDNA during the postoperative period, during adjuvant chemotherapy, or throughout surveillance has consistently been associated with increased recurrence risk and worse survival outcomes in gastroesophageal, pancreatic, biliary, hepatocellular, colorectal, appendiceal, and anal cancers. The clinical utility of ctDNA has been most extensively validated in colorectal cancer, particularly in stage II colon cancer during the postoperative window, where ctDNA-guided de-escalation strategies reduced adjuvant chemotherapy utilization without compromising oncologic outcomes. Consequently, ctDNA testing has been increasingly incorporated into clinical practice across gastrointestinal malignancies. However, assay performance and clinical utility vary according to tumor type, disease stage, and treatment setting. Important limitations include variable sensitivity, uncertainty about optimal testing intervals, challenges in managing molecular recurrence, and the lack of prospective data demonstrating improved outcomes with ctDNA-guided interventions. In this review, we summarize the current evidence supporting tumor-informed ctDNA across gastrointestinal cancers, highlight its strengths and limitations, and discuss practical considerations for integrating this technology into routine oncology practice and shared decision-making.",
+      "authors": [
+        "Alkrekshi A",
+        "Marshall J"
+      ],
+      "venue": "The oncologist",
+      "date": "2026-12-17",
+      "doi": "10.1093/oncolo/oyag500",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204472/",
+      "score": 6.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Colorectal",
+        "Pancreatic",
+        "Liver"
+      ],
+      "summary": "Gastrointestinal malignancies remain a leading cause of cancer-related mortality in the United States. Despite curative-intent treatment, some patients experience recurrence due to micrometastatic disease that is undetectable by conventional imaging."
+    },
+    {
+      "id": "pubmed:43197805",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Diverse Palliative Care Needs, Beliefs, and Lived Experiences Among Hispanics/Latinos Living With Metastatic Cancer: A Qualitative Study.",
+      "abstract": "IntroductionEarly integration of specialty palliative care improves quality of life and satisfaction with care among individuals with metastatic cancer. However, Hispanics/Latinos with metastatic cancer are often less likely to receive palliative care and subsequently experience worse symptom burden than non-Hispanic/Latino Whites. Importantly, little is known about how Hispanics/Latinos view and experience palliative care in both outpatient and inpatient settings. The aim of this qualitative study was to examine palliative care needs, beliefs, and experiences among English- and Spanish-speaking Hispanics/Latinos living with metastatic cancer.MethodsThree, 2-hour focus groups (N=22) were conducted to query: a) communication with care team regarding quality of life and symptom management, b) palliative care beliefs, and c) experiences of inpatient/outpatient palliative care. English- and Spanish-speaking Hispanic/Latino patients undergoing non-curative intent treatment for metastatic solid tumors at the University of Miami Health System were consecutively recruited. A phenomenological approach informed the study design and interview guide. Transcripts were analyzed using rapid qualitative analysis.ResultsOn average, participants were 53 years old and diagnosed with metastatic cancer 5 years prior. Common tumor sites were breast (23%), lung (18%), colorectal (18%), and head/neck (14%). Most participants were receiving chemotherapy (64%), immunotherapy (18%), and/or targeted therapy (14%). The final thematic map included 3 main domains and 10 subthemes. Participants expressed a variety of specialty palliative care needs, including proactively managing new or worsening symptoms and side effects, communicating with their care team about their prognosis, treatment decision-making and weighing available options, and managing psychological distress and fears regarding death. Misconceptions about palliative care were very common, however participants responded positively to a brief educational script about palliative care. Those who previously received palliative care (23%) had overwhelmingly positive experiences.ConclusionFindings indicate missed opportunities to integrate palliative care and alleviate suffering among Hispanics/Latinos with metastatic cancer.",
+      "authors": [
+        "Moreno PI",
+        "Meguro J",
+        "Medina HN",
+        "Khawand-Azoulai M",
+        "Huber MT",
+        "Pons M",
+        "Oltmann C",
+        "Penedo FJ"
+      ],
+      "venue": "Cancer control : journal of the Moffitt Cancer Center",
+      "date": "2026-12-16",
+      "doi": "10.1177/10732748261518069",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197805/",
+      "score": 6.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Breast",
+        "Lung",
+        "Colorectal"
+      ],
+      "summary": "IntroductionEarly integration of specialty palliative care improves quality of life and satisfaction with care among individuals with metastatic cancer. However, Hispanics/Latinos with metastatic cancer are often less likely to receive palliative care and subsequently experience worse symptom burden than non-Hispanic/Latino Whites."
+    },
+    {
+      "id": "pubmed:43197119",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Covalent FAPI PET localizes metastatic medullary thyroid carcinoma: comparison with conventional imaging.",
+      "abstract": "PURPOSE: Recurrent or metastatic medullary thyroid carcinoma (MTC) is difficult to cure owing to inaccurate localization of disease. We previously developed covalent fibroblast activation protein inhibitor ([68Ga]Ga-CTR-FAPI) which demonstrated superior detection of metastatic tumor to second-line imaging [18F]FDG PET-CT. This study further compared [68Ga]Ga-CTR-FAPI PET-CT with the first-line conventional imaging in patients with persistent biochemical MTC. METHODS: This post-hoc analysis of three CTR-FAPI clinical trials included 118 patients with recurrent or metastatic MTC who underwent both [68Ga]Ga-CTR-FAPI PET-CT and conventional imaging (ultrasound, contrast-enhanced CT, magnetic resonance imaging and bone scintigraphy). Diagnostic yields, defined as the proportion of positive findings among all evaluated units (patient/region/lesion) suspected on at least one modality, were compared at patient, region and lesion levels. Histopathology served as reference for selected lesions. Imaging-driven clinical management changes were documented. RESULTS: [68Ga]Ga-CTR-FAPI PET-CT achieved a higher diagnostic yield per patient (93.2% vs. 83.1%, p = 0.019) and per lesion (95.5% vs. 62.9%, p < 0.0001) than conventional imaging. The superiority of [68Ga]Ga-CTR-FAPI PET-CT was most pronounced for mediastinal, hepatic, and bone metastases, with improvements of diagnostic yield per patient ranging from 27.8 to 64.3% points (p = 4.9 × 10- 4-9.7 × 10- 4). Among 155 histopathologically validated lesions, [68Ga]Ga-CTR-FAPI PET-CT showed greater diagnostic accuracy than conventional imaging (92.3% vs. 69.0%, p < 0.0001). [68Ga]Ga-CTR-FAPI PET-CT demonstrated additional or reduced regional detection in 52.5% and 10.2% of patients, respectively, and led to changes in clinical management in 23.7% patients. CONCLUSION: [68Ga]Ga-CTR-FAPI PET-CT provides superior diagnostic performance compared with current routine conventional imaging, supporting treatment decisions for patients with recurrent or metastatic MTC.",
+      "authors": [
+        "Qi Y",
+        "Liu S",
+        "Li Z",
+        "Nie Y",
+        "Xu M",
+        "Chen J",
+        "Zhang X",
+        "Li R",
+        "Cui XY",
+        "Fan X",
+        "Cen T",
+        "Wang Y",
+        "Hu Z",
+        "Li L",
+        "Liu Z",
+        "Liu S",
+        "Lin YS",
+        "Kong Z"
+      ],
+      "venue": "European journal of nuclear medicine and molecular imaging",
+      "date": "2026-12-16",
+      "doi": "10.1007/s00259-026-08347-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197119/",
+      "score": 6.0,
+      "categories": [
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [],
+      "summary": "[68Ga]Ga-CTR-FAPI PET-CT provides superior diagnostic performance compared with current routine conventional imaging, supporting treatment decisions for patients with recurrent or metastatic MTC."
+    },
+    {
+      "id": "nct:NCT07998211",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Newer Immunotherapy Treatments to Multiple Genital Warts",
+      "abstract": "Managing multiple genital warts presents a significant clinical challenge due to high recurrence rates and the limitations of conventional destructive therapies, which often fail to eradicate subclinical surrounding infections. Intralesional immunotherapy has emerged as a promising alternative capable of inducing systemic, cell-mediated immunity against the human papillomavirus (HPV). Specifically, intralesional injection of the quadrivalent HPV vaccine utilizes non-infectious virus-like particles (VLPs) to elicit a robust humoral and cellular immune response, which not only enhances the clearance of existing injected and distant untreated warts but also provides long-term protection against future reinfection. Similarly, intralesional Candida antigen stimulates a localized delayed-type hypersensitivity reaction that recruits T-lymphocytes and upregulates Th1 cytokines, thereby triggering a systemic immune-mediated clearance of both target and distant lesions without causing scarring. In contrast, topical podophyllin 25% serves as a traditional, locally acting cytotoxic agent that arrests mitotic cell division in metaphase, resulting in localized tissue necrosis and mechanical ablation of visible exophytic lesions, though its efficacy remains confined to the direct site of application.",
+      "authors": [
+        "Armed Forces College of Medicine, Cairo, Egypt"
+      ],
+      "venue": "Armed Forces College of Medicine, Cairo, Egypt",
+      "date": "2026-12-16",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT07998211",
+      "phases": [
+        "Phase 3"
+      ],
+      "status": "Recruiting",
+      "conditions": [
+        "Multiple Genital Warts",
+        "Sexual Transmitted Disease"
+      ],
+      "interventions": [
+        "Group A will be Treated with intralesional Quadrivalent Human Papilloma Virus Vaccine ( Gardasil )",
+        "- Group B will be Treated with intralesional Candida Antigen",
+        "- Group C will receive topical Podophyllin 25%"
+      ],
+      "score": 6.0,
+      "categories": [
+        "Immunotherapy",
+        "Cancer Vaccines"
+      ],
+      "cancer_types": [],
+      "summary": "Managing multiple genital warts presents a significant clinical challenge due to high recurrence rates and the limitations of conventional destructive therapies, which often fail to eradicate subclinical surrounding infections. Intralesional immunotherapy has emerged as a promising alternative capable of inducing systemic, cell-mediated immunity against the human papillomavirus (HPV)."
+    },
+    {
+      "id": "europepmc:PPR:PPR1392540",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Seven-Year Disease-Free Survival After Multimodality Treatment of Oligometastatic Non–Small Cell Lung Cancer Presenting with a Solitary Cerebellar Metastasis: A Case Report",
+      "abstract": "Oligometastatic non-small-cell lung cancer (NSCLC) represents an intermediate state between localized and widely metastatic disease, in which selected patients with limited metastatic burden may benefit from aggressive local treatment with curative intent. We report the case of a 64-yearold man with lung adenocarcinoma and a solitary symptomatic cerebellar metastasis. The patient, a heavy smoker with a 100 pack-year history and a strong family history of lung adenocarcinoma, presented with persistent vertigo. Brain magnetic resonance imaging revealed a 2.5-cm right cerebellar lesion with surrounding vasogenic edema, while staging computed tomography and 18FFDG PET/CT demonstrated a 4-cm right upper-lobe primary tumor with mediastinal lymphadenopathy, consistent with de novo oligometastatic (M1b) NSCLC. Following multidisciplinary tumor board discussion, the cerebellar metastasis was surgically resected and subsequently treated with stereotactic radiotherapy to the surgical cavity. After recovery from local brain treatment, the patient received four cycles of carboplatin and paclitaxel, resulting in a partial response according to RECIST criteria, with no evidence of intracranial recurrence. Given sustained control of the oligometastatic site, consolidative concurrent chemoradiotherapy was administered to the thoracic disease, consisting of 70 Gy in 35 fractions with weekly carboplatin and paclitaxel. Following completion of chemoradiotherapy, pembrolizumab was administered for two years. The treatment strategy was well tolerated, and the patient remains under active surveillance with no evidence of disease recurrence for seven years. This case highlights the potential value of individualized, multidisciplinary multimodality treatment in carefully selected patients with de novo oligometastatic NSCLC and solitary brain metastasis, supporting the possibility of long-term disease-free survival following radical local control combined with systemic therapy and immunotherapy.",
+      "authors": [
+        "Christodoulopoulos G",
+        "Tsapakidis K",
+        "Papadopoulos V",
+        "Samaras I",
+        "Markou A",
+        "Kokkalis A",
+        "Lazarou A",
+        "Aidarinis C",
+        "Perifanou-Sotiri S",
+        "Vervainiotis D",
+        "Rammou V",
+        "Vlachou M",
+        "Stavrou N",
+        "Kotsakis A"
+      ],
+      "venue": "Preprints.org",
+      "date": "2026-12-15",
+      "doi": "10.20944/preprints202612.1523.v1",
+      "url": "https://doi.org/10.20944/preprints202612.1523.v1",
+      "score": 6.0,
+      "categories": [
+        "Immunotherapy",
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Lung",
+        "Brain"
+      ],
+      "summary": "Oligometastatic non-small-cell lung cancer (NSCLC) represents an intermediate state between localized and widely metastatic disease, in which selected patients with limited metastatic burden may benefit from aggressive local treatment with curative intent. We report the case of a 64-yearold man with lung adenocarcinoma and a solitary symptomatic cerebellar metastasis."
+    },
+    {
+      "id": "pubmed:43189127",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Clonorchis sinensis-associated hepatocellular carcinoma: coagulation dysregulation and poor prognosis.",
+      "abstract": "BACKGROUND: Coagulation activation is a hallmark of malignant tumors. Increasing evidence indicates that Clonorchis sinensis (C. sinensis) infection is associated with poor prognosis in hepatocellular carcinoma (HCC). However, its role in coagulation dysregulation in HCC remains unclear. METHODS: In this study, we systematically compared the clinical characteristics, PVTT prevalence, and recurrence-free survival (RFS) between C. sinensis-infected (C. sinensis (+)) and non-infected (C. sinensis (-)) HCC patients who underwent curative resection. Preoperative coagulation-related hematological parameters were further compared between the two groups. RNA-seq, miRNA-seq, and ATAC-seq data from C. sinensis (+) and C. sinensis (-) HCC tumors were analyzed to investigate coagulation-related alterations. Public HepG2 ChIP-seq data were used as a reference for histone modification profiles. Selected gene expression findings were further assessed by RT-qPCR in tumor tissues and HCC cell lines. RESULTS: Among HCC patients who underwent curative resection, C. sinensis (+) patients exhibited shorter postoperative RFS and higher prevalence of PVTT. Clinically, coagulation parameters in C. sinensis (+) HCC patients were elevated, including fibrinogen(FIB), D-dimer(DD), and platelet(PLT) counts, along with reduced antithrombin III(ATIII). Exploratory RNA-seq screening identified 19 coagulation-related DEGs based on nominal P values and fold-change criteria, including upregulated MMP7, MMP2, and PCLO and downregulated GZMB, LCK, and GATA3. Expression changes in selected genes were further assessed by RT-qPCR in HCC tissues and cell lines. ATAC-seq identified differential chromatin accessibility in tumor tissues, while miRNA-seq identified 154 dysregulated miRNAs, including 15 potentially targeting seven differentially expressed coagulation-related genes. CONCLUSIONS: Our findings suggest that C. sinensis infection is associated with coagulation dysregulation and poorer postoperative outcomes in patients who underwent curative resection for HCC.",
+      "authors": [
+        "Zhou L",
+        "Li J",
+        "Luo X",
+        "Xu Y",
+        "Sun L",
+        "Wei C",
+        "Lin Q",
+        "Qin Y",
+        "Fang M",
+        "Su J",
+        "Chen J"
+      ],
+      "venue": "Frontiers in immunology",
+      "date": "2026-11-30",
+      "doi": "10.3389/fimmu.2026.1908954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189127/",
+      "score": 6.0,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "Our findings suggest that C. sinensis infection is associated with coagulation dysregulation and poorer postoperative outcomes in patients who underwent curative resection for HCC."
+    },
+    {
+      "id": "pubmed:43206738",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Acinar cell carcinoma arising from gastric heterotopic pancreas: a rare case report.",
+      "abstract": "BACKGROUND: Heterotopic pancreas is an uncommon congenital anomaly that is typically asymptomatic and benign. Malignant transformation within heterotopic pancreatic tissue is exceedingly rare, and acinar cell carcinoma is an especially unusual subtype. Preoperative diagnosis is challenging due to marked variability in endoscopic manifestations and the frequent occurrence of negative biopsy results. CASE PRESENTATION: We report the case of a 64-year-old male who presented with an 8-month history of abdominal mild pain and distension. Endoscopy revealed an approximately 4-cm mass at the greater curvature of the gastric body, with surface congestion and erosion. Initial biopsies were non-diagnostic. Endoscopic ultrasound(EUS) and computed tomography (CT) indicated a spherical-like mass protruding into the gastric lumen, exhibiting homogeneous hypoechoic features. The patient underwent diagnostic endoscopic submucosal dissection (ESD). Imaging findings in conjunction with postoperative pathology indicated that the gastric lesion was an acinar cell carcinoma (ACC) originating from ectopic pancreatic tissue. Subsequently, to achieve curative resection, the patient underwent additional proximal gastrectomy with D1 + lymphadenectomy and esophagogastrostomy. Fortunately, no residual tumor or lymph-node metastasis was identified in the post-operative surgical specimen. During the 1-year follow-up period, the patient remained disease-free, with stable tumor marker levels and no evidence of recurrence on serial endoscopic and abdominal imaging evaluations. CONCLUSION: Ectopic pancreatic malignancy is rare, and ectopic pancreatic malignancy to acinar cell carcinoma is even rarer, the accurate identification of such lesions is crucial,, as complete imaging evaluation and thorough pathological analysis are essential for definitive diagnosis. Long-term postoperative monitoring plays a key role in accumulating clinical experience in the follow-up management of these patients.",
+      "authors": [
+        "Cao X",
+        "Cui Y",
+        "Xu L"
+      ],
+      "venue": "BMC gastroenterology",
+      "date": "2026-09-29",
+      "doi": "10.1186/s12876-026-05408-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206738/",
+      "score": 6.0,
+      "categories": [
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Pancreatic",
+        "Gastric"
+      ],
+      "summary": "Ectopic pancreatic malignancy is rare, and ectopic pancreatic malignancy to acinar cell carcinoma is even rarer, the accurate identification of such lesions is crucial,, as complete imaging evaluation and thorough pathological analysis are essential for definitive diagnosis. Long-term postoperative monitoring plays a key role in accumulating clinical experience in the follow-up management of these patients."
+    },
+    {
+      "id": "pubmed:43187590",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Mitotic bypass and continued endocycling promote cancer cell survival after genotoxic chemotherapy.",
+      "abstract": "Genotoxic chemotherapies are central components of the treatment regimen for most cancers but are rarely curative. Drug-tolerant persister cells (DTPs) evade cell death during these treatments by accessing transient adaptive states and can contribute to cancer progression after treatment. Here, we demonstrate that cancer cells can survive genotoxic chemotherapy-induced stress by accessing a DTP state wherein stress-induced bypass of mitosis precipitates continued endocycling which promotes survival by allowing cells to evade mitotic catastrophe and cell death. Mechanistic studies indicate that persistent DNA damage signaling in endocycling persister cells triggers sustained p53-independent CDK1 inhibition by WEE1 and Myt1. Continued survival in endocycling persisters is dependent on activation of this G2 checkpoint, and disrupting WEE1 or Myt1 activity using clinical-stage small molecule inhibitors is sufficient to drive CDK1 reactivation, forcing mitotic entry, catastrophe, and cell death. Our results define endocycling DTPs as targetable mediators of cancer cell persistence after genotoxic therapy.",
+      "authors": [
+        "Truskowski K",
+        "Rolle L",
+        "Wang B",
+        "Butler G",
+        "Yang ME",
+        "Pienta KJ",
+        "Amend SR"
+      ],
+      "venue": "Cell death & disease",
+      "date": "2026-09-25",
+      "doi": "10.1038/s41419-026-09305-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187590/",
+      "score": 6.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy"
+      ],
+      "cancer_types": [],
+      "summary": "Genotoxic chemotherapies are central components of the treatment regimen for most cancers but are rarely curative. Drug-tolerant persister cells (DTPs) evade cell death during these treatments by accessing transient adaptive states and can contribute to cancer progression after treatment."
+    },
+    {
+      "id": "nct:NCT08006804",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Isatuximab and Linvoseltamab in Transplant-ineligible or Transplant-deferred Participants With NDMM",
+      "abstract": "This is an open-label, multicenter, parallel group, Phase 3, randomized (randomly assigned), active-controlled trial in adult patients with MM (multiple myeloma). This trial will test the efficacy and safety of isatuximab (Isa) combined with linvoseltamab (Linvo) (IsaLinvo) versus a combination of isatuximab (Isa), bortezomib (V), lenalidomide (R), and dexamethasone (d) (IsaVRd) in transplant-ineligible or transplant-deferred participants with NDMM. MM is a type of blood cancer affecting plasma cells. These cells are found in the bone marrow and help fight infection. Cancerous plasma cells multiply uncontrollably and take over the function of normal cells causing health issues. Stem cell transplantation is an MM therapy that replaces cancer cells with healthy cells. Not all participants can undergo stem cells transplantation. Isatuximab is an antibody that binds to a protein called CD38, which is found on most of these cancer cells. Antibody binding encourages the body's immune system to destroy the cancer cells. Linvoseltamab is a type of treatment that helps your immune system find and attack multiple myeloma cells. It works by linking immune cells (called T cells) to myeloma cells that carry a protein called BCMA, helping the immune system recognize and destroy the cancer cells.IsaLinvo treatment will be compared to IsaVRd. Participants receive either IsaLinvo or IsaVRd. The trial compares how effective and safe IsaLinvo is compared to IsaVRd. The trial contains 2 parts: * Part 1, \\- 3 different regimens of IsaLinvo are tested, to determine the best dose (also known as recommended dose) of linvoseltamab. * Part 2, - participants receive either IsaLinvo regimen selected in Part 1 or IsaVRd. Participants are screened before receiving trial treatment.",
+      "authors": [
+        "Sanofi"
+      ],
+      "venue": "Sanofi",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08006804",
+      "phases": [
+        "Phase 3"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Plasma Cell Myeloma"
+      ],
+      "interventions": [
+        "Isatuximab SC",
+        "Linvoseltamab",
+        "Bortezomib",
+        "Dexamethasone",
+        "Lenalidomide",
+        "Montelukast PO",
+        "Dexamethasone PO or IV",
+        "Methylprednisolone IV",
+        "Diphenhydramine PO or IV",
+        "Acetaminophen PO or IV",
+        "Immunoglobulin / Replacement therapy (IV or SC)",
+        "Acyclovir PO",
+        "Trimethoprim-sulfamethoxazole PO"
+      ],
+      "score": 5.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Myeloma"
+      ],
+      "summary": "This is an open-label, multicenter, parallel group, Phase 3, randomized (randomly assigned), active-controlled trial in adult patients with MM (multiple myeloma)."
+    },
+    {
+      "id": "pubmed:43214782",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "LSCC-NeoBench: a multimodal expert-annotated benchmark for evaluating vision-language models on neoadjuvant chemo-immunotherapy response prediction in resectable lung squamous cell carcinoma.",
+      "abstract": "BACKGROUND: Major pathological response (MPR) and pathological complete response (pCR) to neoadjuvant chemo-immunotherapy are validated surrogates in resectable lung squamous cell carcinoma (LUSC), yet pretreatment prediction is unmet. Vision-language models (VLMs) are explored for clinical support, but their ability to integrate clinical, radiological and pathological data is poorly characterised. METHODS: We constructed LSCC-NeoBench v1.0, an expert-annotated 680-question multimodal benchmark, from 40 male patients (median age 62.5 years) with resectable LUSC treated with platinum-based neoadjuvant chemo-immunotherapy then surgery. Questions are nested within patients; inference uses case-level bootstrap resampling for within-patient clustering. Three tiers: perception (T1, 160: stain ID, CT lobe localisation), interpretation (T2, 160: CD8 TIL grading, PD-L1 TPS, AJCC 8th staging, NLR read-out) and outcome prediction (T4, 360: pCR ×5 modality-ablation configurations, MPR ×2, 3-class response, residual tumour %). Identical prompts and deterministic decoding (temperature 0) were pre-specified. RESULTS: Across five frontier VLMs (gpt-5, claude-sonnet-5, gemini-2.5-pro, qwen3.5-plus, kimi-k3), simple-task accuracy was 100% (NLR read-out), 87.5-100% (AJCC staging), 57.5-64.2% (stain identification) and 72.5-95.0% (CT lobe localisation). pCR prediction (T4.1) under C5 peaked at 75.0% raw accuracy, but balanced accuracy was modest (46.8-64.2%; per-model 95% CI widths 8.3-41.4 pp), and all under-performed a majority-class predictor (77.5% raw accuracy) despite exceeding uniform chance (50%). In an independent-addition ablation, CT gave the largest raw-accuracy gain (median +7.5 pp), pathology essentially zero (+0.0 pp), and inflammatory markers the largest balanced-accuracy gain (+14.3 pp). The full multimodal combination under-performed the sum of single-modality gains for three of five models (interaction median -12.4 pp; range -21.0 to +2.3 pp under balanced accuracy). This observed, exploratory multimodal-fusion pattern (a hypothesis-generating, not mechanistic, claim) is consistent with current VLMs not yet reliably integrating simultaneous modalities. Limitations: modest sample size (wide per-task 95% CIs), no balanced-accuracy modality gain reaching Holm-corrected significance, and an all-male single-centre cohort (consistent with Chinese LUSC epidemiology, although selection bias cannot be excluded); human-expert evaluation is ongoing and external validation is required. CONCLUSIONS: LSCC-NeoBench offers a reusable, date-stamped multimodal evaluation set for cross-sectional comparison of VLM performance in LUSC. Our results quantify the gap to the pathological reference standard and identify areas for improvement.",
+      "authors": [
+        "Kang K",
+        "Wang Z",
+        "Liang X",
+        "Wang S",
+        "Li B"
+      ],
+      "venue": "Frontiers in digital health",
+      "date": "2026-12-18",
+      "doi": "10.3389/fdgth.2026.2003051",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214782/",
+      "score": 5.0,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "LSCC-NeoBench offers a reusable, date-stamped multimodal evaluation set for cross-sectional comparison of VLM performance in LUSC. Our results quantify the gap to the pathological reference standard and identify areas for improvement."
+    },
+    {
+      "id": "nct:NCT08002371",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Does High-dose Radiotherapy Prolong Survival in Limited-stage Small-cell Lung Cancer?",
+      "abstract": "The DAHRTS study is a randomized phase III study aiming to investigate whether high-dose, twice-daily thoracic radiotherapy improves survival for patients with small-cell lung cancer in limited stage. Additionally, the survival benefit and tolerabitility of the high-dose thoracic radiotherapy among patients who receive immunotherapy after chemoradiotherapy will be investigated.",
+      "authors": [
+        "Norwegian University of Science and Technology"
+      ],
+      "venue": "Norwegian University of Science and Technology",
+      "date": "2026-12-18",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08002371",
+      "phases": [
+        "Phase 3"
+      ],
+      "status": "Recruiting",
+      "conditions": [
+        "Limited Stage Small Cell Lung Cancer"
+      ],
+      "interventions": [
+        "High-dose BID thoracic radiotherapy"
+      ],
+      "score": 5.0,
+      "categories": [
+        "Immunotherapy",
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "The DAHRTS study is a randomized phase III study aiming to investigate whether high-dose, twice-daily thoracic radiotherapy improves survival for patients with small-cell lung cancer in limited stage. Additionally, the survival benefit and tolerabitility of the high-dose thoracic radiotherapy among patients who receive immunotherapy after chemoradiotherapy will be investigated."
+    },
+    {
+      "id": "europepmc:PPR:PPR1397257",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Spatial multi-omics reveals a spatial-temporal maturation model of cancer nests and stratifies clinical outcomes in triple-negative breast cancer",
+      "abstract": "Background: Triple-negative breast cancer (TNBC) shows spatial and molecular heterogeneity. Conventional clinical staging fails to capture micro-architectural heterogeneity, and the mechanisms underlying the frequent divergence between pathological complete response (pCR) and disease-free survival (DFS) remain unclear. We built a spatial-temporal maturation model to explain this heterogeneity. Methods: We combined bulk transcriptomics, single-cell RNA sequencing, spatial transcriptomics, and immunohistochemistry. We built a cancer nest maturation model to define distinct tumor functional states and derived a four-group classification from this model. ILF2 marked structural maturity and MIF marked immune maturity. These two axes stratified patients into four groups. We used this four-group classification to validate our model, examined whether the classification was independent of TNM staging, and evaluated its predictive value for recurrence dynamics. Results: We identified a spatial-temporal maturation trajectory for cancer nests, which was supported by the ILF2/MIF four-group classification and CAF-associated features. The central region of nascent cancer nests represents an ILF2-high proliferative core with an immune-desert phenotype. Mature peripheral regions become ILF2-low and acquire stromal MIF alongside immune exhaustion features. The ILF2/MIF classifier stratified patients according to pCR status and DFS, independently of T and N staging. Notably, the HH group had the most favorable overall prognosis, whereas the LH group exhibited the poorest prognosis and a delayed, late-recurrence pattern. This model also explains the \"seed and soil\" paradox: LL group had high metastatic potential but lacked the MIF shield, making them more vulnerable to immune clearance. Finally, the six TNBC subtypes may represent distinct functional niches along this maturation continuum. Conclusions: We propose a cancer nest maturation model where ILF2 and MIF define structural and immune maturation states. Collectively, our findings establish a spatial-temporal maturation framework that reinterprets pCR-DFS decoupling through an ecological lens, with the ILF2/MIF axis serving as a clinically tractable readout for this ecological program in TNBC.",
+      "authors": [
+        "Wang Z",
+        "Jing B",
+        "Wang Q",
+        "Lu C",
+        "Sun Q",
+        "Cheng L",
+        "Xin W",
+        "Zhang S",
+        "Han S",
+        "Zhang J",
+        "Kong B"
+      ],
+      "venue": "bioRxiv",
+      "date": "2026-12-17",
+      "doi": "10.64898/2026.12.15.774210",
+      "url": "https://doi.org/10.64898/2026.12.15.774210",
+      "score": 5.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "We propose a cancer nest maturation model where ILF2 and MIF define structural and immune maturation states. Collectively, our findings establish a spatial-temporal maturation framework that reinterprets pCR-DFS decoupling through an ecological lens, with the ILF2/MIF axis serving as a clinically tractable readout for this ecological program in TNBC."
+    },
+    {
+      "id": "pubmed:43222085",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Integrated single-cell and spatial transcriptomic analysis characterizes a TNBC-enriched EP5-associated malignant epithelial program and prioritizes REEP4 in breast cancer.",
+      "abstract": "BACKGROUND: Triple-negative breast cancer (TNBC) exhibits pronounced epithelial-state plasticity, aggressive clinical behavior, and heterogeneous responses to immune checkpoint blockade (ICB)-based neoadjuvant therapy. Bulk transcriptomic analyses cannot resolve epithelial-state heterogeneity or spatial organization, limiting the interpretation of subtype-associated malignant programs. Integrating single-cell RNA sequencing (scRNA-seq) with spatial transcriptomics (ST) provides an opportunity to characterize TNBC-enriched epithelial programs within their tissue context. METHODS: We integrated scRNA-seq profiles from 96 breast specimens across multiple breast cancer subtypes with ST datasets to characterize epithelial heterogeneity, pathway activity, transcriptional programs, and spatial organization. EP5-associated signatures were evaluated in independent bulk transcriptomic cohorts for clinicopathological, prognostic, and immunological associations. Non-negative matrix factorization (NMF), survival analyses, and in vitro siRNA-mediated knockdown assays in TNBC cell lines were used to prioritize candidate mediators. RESULTS: EP5 was characterized as a TNBC-enriched epithelial program associated with cell-cycle activation, malignant-like CNV features, spatially pathway-active regions, adverse clinicopathological characteristics, and unfavorable survival-related patterns in retrospective cohorts. Spatial transcriptomic analysis suggested that EP5-high regions were associated with proliferative and pathway-active tissue niches, including regions with higher MKI67 expression. EP5-high tumors also showed increased immune checkpoint expression, higher tertiary lymphoid structure scores, and an observational association with pathological complete response after ICB plus neoadjuvant chemotherapy. Within EP5, NMF identified MP1 as an adverse-prognosis transcriptional program, and REEP4 was prioritized as a candidate functional mediator. siRNA-mediated REEP4 knockdown reduced TNBC cell proliferation and migration in vitro. CONCLUSIONS: This study refines prior single-cell and spatial transcriptomic observations by characterizing EP5 as a spatially heterogeneous, TNBC-enriched epithelial program associated with adverse clinicopathological, prognostic, and immune-related features. The MP1/REEP4 axis may represent a candidate vulnerability within this program. Further subtype-adjusted, patient-derived, prospective, and mechanistic validation is required before EP5- or REEP4-related strategies can inform TNBC risk assessment or therapeutic guidance.",
+      "authors": [
+        "Li Y",
+        "Liu X",
+        "Du J",
+        "Shi Y",
+        "Ju Y",
+        "Li Y",
+        "Yang T",
+        "Li H"
+      ],
+      "venue": "Journal of cancer research and clinical oncology",
+      "date": "2026-09-25",
+      "doi": "10.1007/s00432-026-06621-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222085/",
+      "score": 5.0,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "This study refines prior single-cell and spatial transcriptomic observations by characterizing EP5 as a spatially heterogeneous, TNBC-enriched epithelial program associated with adverse clinicopathological, prognostic, and immune-related features. The MP1/REEP4 axis may represent a candidate vulnerability within this program."
+    },
+    {
+      "id": "europepmc:PPR:PPR1399537",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "Prognostic Value of a Bidirectional Drug-Based Score in Patients withNon-Sm all Cell Lung Cancer Receiving First-Line Chemo-Immunotherapy: A Retrospe ctive Cohort Study",
+      "abstract": "Abstract Aim To develop a bidirectional drug-based prognostic score integrating harmful and protective concomitant medications, and to compare its predictive value with the Buti score in patients with non-small cell lung cancer (NSCLC) receiving first-line chemo-immunotherapy (CIT). Methods We retrospectively screened patients with NSCLC initiating first-line CIT. Baseline exposure to NSAIDs, corticosteroids, antibiotics, PPIs, probiotics, metformin, statins, ACEIs, and opioids was recorded. Primary endpoints were objective response rate (ORR), progression-free survival (PFS), and overall survival (OS). Drug classes associated with OS in univariate Cox regression were used to construct a bidirectional drug-based prognostic score. Patients were stratified into good-, intermediate-, and poor-prognosis groups. Performance was assessed using C-index, time-dependent AUCs, calibration curves, and decision curve analysis (DCA), with 1000 bootstrap resamples. The score was compared with the Buti score, and risk reclassification was quantified using net reclassification improvement (NRI) and integrated discrimination improvement (IDI) Results Among 192 patients, antibiotics, PPIs, NSAIDs, and corticosteroids were associated with shorter OS, whereas probiotics, statins, and metformin were associated with longer OS. A bidirectional score stratified patients into good (n = 46), intermediate (n = 86), and poor (n = 60) groups. Across these groups, median OS was 47, 25, and 18 months; median PFS was 27, 18, and 11 months; and ORRs were 58.7%, 41.9%, and 31.7% (all P",
+      "authors": [
+        "Zeng T",
+        "Han W",
+        "Wang L",
+        "Zhu L",
+        "Gan S",
+        "Xu X",
+        "Lin C",
+        "Zhao H",
+        "Yuan Z"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-21",
+      "doi": "10.21203/rs.3.rs-11792450/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11792450/v1",
+      "score": 4.5,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Lung"
+      ],
+      "summary": "Abstract Aim To develop a bidirectional drug-based prognostic score integrating harmful and protective concomitant medications, and to compare its predictive value with the Buti score in patients with non-small cell lung cancer (NSCLC) receiving first-line chemo-immunotherapy (CIT). Methods We retrospectively screened patients with NSCLC initiating first-line CIT."
+    },
+    {
+      "id": "nct:NCT08006284",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Study of Ruxolitinib XR for Minimization of Immunosuppression Following Reduced Intensity Conditioning Haploidentical Peripheral Blood Stem Cell Transplant With High-dose Posttransplant Cyclophosphamide in Older Adults",
+      "abstract": "This is a single arm phase II study to estimate the 1-year graft-versus-host disease (GVHD)-free, relapse-free survival (GRFS) among patients \\>50 years of age undergoing reduced intensity condition (RIC) haploidentical peripheral blood stem cell transplant (haplo-PBSCT) with a post-transplant cyclophosphamide (PTCy)-based graft-versus-host disease (GVHD) prophylaxis regimen and incorporation of peri-transplant extended relapse ruxolitinib (ruxolitinib XR) and removal of mycophenolate mofetil (MMF).",
+      "authors": [
+        "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins"
+      ],
+      "venue": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+      "date": "2026-12-21",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08006284",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Acute Leukemia in Remission",
+        "High Risk MDS",
+        "CML, Refractory"
+      ],
+      "interventions": [
+        "ruxolitinib XR"
+      ],
+      "score": 4.5,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Leukemia"
+      ],
+      "summary": "This is a single arm phase II study to estimate the 1-year graft-versus-host disease (GVHD)-free, relapse-free survival (GRFS) among patients \\>50 years of age undergoing reduced intensity condition (RIC) haploidentical peripheral blood stem cell transplant (haplo-PBSCT) with a post-transplant cyclophosphamide (PTCy)-based graft-versus-host disease (GVHD) prophylaxis regimen and incorporation of peri-transplant…"
+    },
+    {
+      "id": "nct:NCT08005608",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "A Phase 1/2a Study of HMPL-A177 in Participants With Advanced Solid Tumors",
+      "abstract": "This is a first-in-human (FIH), multicenter, open-label, phase I/Ⅱa clinical study of HMPL-A177 in participants with advanced solid tumors\\*, who are refractory or progressed on/after available standard treatment.",
+      "authors": [
+        "Hutchmed"
+      ],
+      "venue": "Hutchmed",
+      "date": "2026-12-21",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08005608",
+      "phases": [
+        "Phase 1",
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Solid Tumor, Adult"
+      ],
+      "interventions": [
+        "HMPL-177"
+      ],
+      "score": 4.5,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [],
+      "summary": "This is a first-in-human (FIH), multicenter, open-label, phase I/Ⅱa clinical study of HMPL-A177 in participants with advanced solid tumors\\*, who are refractory or progressed on/after available standard treatment."
+    },
+    {
+      "id": "pubmed:43190896",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Radiotherapy for cutaneous squamous cell carcinoma of the head and neck in the cemiplimab era: a position paper on behalf of the AIRO head and neck working group.",
+      "abstract": "BACKGROUND: Cutaneous squamous cell carcinoma of the head and neck (cHNSCC) accounts for approximately 75% of all cutaneous squamous cell carcinoma (cSCC) cases. Cemiplimab, the first anti-PD-1 agent approved for unresectable or metastatic cSCC, elicits durable responses in approximately 45% of patients, although primary or acquired resistance remains frequent. Radiotherapy (RT) is a cornerstone for achieving durable local tumor control and may enhance effectiveness of immunotherapy through immune modulation. OBJECTIVE: To review available evidence and provide practical recommendations for integrating RT with cemiplimab in cHNSCC from a radiation oncology perspective. METHODS: A PRISMA-informed narrative review was conducted using PubMed, Embase, Scopus, and gray literature (2017-2025), including adult patients with cHNSCC treated with RT, cemiplimab, and their combined or sequential use. Evidence was grouped into resectable, unresectable, and oligometastatic scenarios and graded heuristically as strong, moderate, low, or emerging. Consensus statements were developed and approved by expert consensus. RESULTS: Twenty-one studies were included. Practical recommendations were formulated to delineate the role of RT in the cemiplimab era across clinical scenarios. CONCLUSION: RT remains a relevant component in cHNSCC management, contributing to local control and potentially enhancing systemic immune responses. Prospective trials are needed to refine sequencing, dose, and patient selection.",
+      "authors": [
+        "D'Onofrio I",
+        "Di Rito A",
+        "D'Ippolito E",
+        "D'Angelo E",
+        "Nardone V",
+        "Merlotti A",
+        "Bonomo P"
+      ],
+      "venue": "La Radiologia medica",
+      "date": "2026-12-15",
+      "doi": "10.1007/s11547-026-02317-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190896/",
+      "score": 4.5,
+      "categories": [
+        "Immunotherapy",
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Head & Neck"
+      ],
+      "summary": "RT remains a relevant component in cHNSCC management, contributing to local control and potentially enhancing systemic immune responses. Prospective trials are needed to refine sequencing, dose, and patient selection."
+    },
+    {
+      "id": "europepmc:PPR:PPR1393112",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "OncoSML-TME Surgery-Free Cancer Immunotherapy via Five-Layer Self-Adjuvanting mRNA Vaccine",
+      "abstract": "Abstract Background. Cancer kills approximately 10 million people annually and costs the global economy over $200 billion in direct medical expenditure. Despite decades of therapeutic progress, the majority of patients with solid tumors are diagnosed at Stage III–IV — where surgery is frequently inaccessible, chemotherapy provides temporary palliation, and checkpoint inhibitors achieve durable responses in only 20–40% of patients. Personalized mRNA cancer vaccines have emerged as the most promising next-generation modality, with the landmark KEYNOTE-942 trial demonstrating a 49% reduction in recurrence or death risk in resected Stage III–IV melanoma. However, all current clinical programs deploy vaccines in the adjuvant setting — after surgery — not as standalone tumor-eradicating therapies. The fundamental barriers to surgery-free immunotherapy are four: the immunosuppressive tumor microenvironment (TME), physical barriers to immune infiltration, PD-L1-mediated adaptive immune resistance, and tumor heterogeneity and immune escape. Here we present OncoSML-TME, a computationally extended framework incorporating a five-layer self-adjuvanting mRNA vaccine architecture designed to overcome each of these barriers simultaneously, with every identified technical limitation paired with a concrete, scientifically grounded, near-term achievable solution. Methods. We conducted a large-scale in silico validation across 10,000 synthetic but biologically realistic patient genomes, spanning 12 major cancer types including lung adenocarcinoma, melanoma, colorectal, breast, pancreatic, cervical, prostate, hepatocellular, ovarian, bladder, gastric, and glioblastoma. Virtual genomes were generated from TCGA somatic mutation frequency distributions, COSMIC v3.4 mutational signatures, 1000 Genomes Project HLA haplotype frequencies across 26 global populations, and gnomAD v4.0 germline variant data. Each genome was processed through the seven-stage OncoSML-TME pipeline, generating a personalized five-layer mRNA vaccine construct comprising: (1) 15–30 patient-specific clonally-prioritized neoantigens implemented as self-amplifying mRNA (sa-mRNA); (2) STING-responsive IL-12 and F42A-IL-2 cytokine mRNAs; (3) a bifunctional TGF-β decoy receptor-albumin fusion mRNA; (4) lipid-conjugated cyclic GMP-AMP (cGAMP) STING agonist achieving >85% LNP encapsulation efficiency; and (5) a tumor-conditional bispecific anti-PD-L1/EpCAM nanobody mRNA with pH-sensitive activation domain. All eight identified technical limitations were addressed with integrated solutions, including patient-specific digital twin validation, AlphaFold3-based ultra-rare HLA prediction, epigenetic neoantigenisation for ultra-low TMB cancers, liquid biopsy-driven dynamic booster vaccine protocols, and a detailed India manufacturing pathway targeting ₹2 lakh per patient by 2030. Results. Of 10,000 simulated genomes, 9,996 (99.96%; 95% CI: 99.92–99.98%) generated immunologically complete, safety-validated five-layer vaccine constructs. Four failures (0.04%) were attributable to ultra-low tumor mutational burden ( Conclusions. OncoSML-TME, with its eight integrated limitation-solution pairs, represents the most complete computational framework yet described for surgery-free personalized cancer immunotherapy. The five-layer architecture is mechanistically coherent, computationally validated at unprecedented scale, and paired with concrete solutions to every identified technical barrier. The framework warrants urgent wet-lab validation and clinical translation, with a proposed Phase 1 trial at AIIMS Delhi in 2028–2029. All code, simulation parameters, and virtual genome datasets are publicly available at https://github.com/aditya2909rb/sml-project under MIT license.",
+      "authors": [
+        "Bardhan A"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-15",
+      "doi": "10.21203/rs.3.rs-12085732/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-12085732/v1",
+      "score": 4.5,
+      "categories": [
+        "Immunotherapy",
+        "Cancer Vaccines",
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Breast",
+        "Lung",
+        "Colorectal",
+        "Prostate",
+        "Pancreatic",
+        "Melanoma",
+        "Brain",
+        "Ovarian",
+        "Liver",
+        "Gastric",
+        "Bladder",
+        "Cervical"
+      ],
+      "summary": "Abstract Background. Cancer kills approximately 10 million people annually and costs the global economy over $200 billion in direct medical expenditure."
+    },
+    {
+      "id": "pubmed:43217368",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Targeting the PI3K/AKT pathway in PTEN-mutated hormone receptor positive endometrial carcinoma: A case report on clinical response to capivasertib and fulvestrant in a heavily pretreated patient.",
+      "abstract": "BACKGROUND: Treatment options for recurrent or metastatic endometrial cancer (EC) remain limited after failure of established systemic therapies. The NSMP subgroup is heterogeneous, often hormone receptor (HR) positive, and frequently harbours PI3K/AKT pathway alterations. PTEN loss-of-function mutations provide a biological rationale for AKT inhibition. Although capivasertib plus fulvestrant has shown benefit in HR positive, HER2-negative breast cancer, clinical evidence in PTEN-mutated NSMP EC remains limited. CASE: We report a 67-year-old woman with metastatic HR positive NSMP EC harboring a likely pathogenic PTEN splice-site mutation. Initially diagnosed with grade 2 endometrioid EC, FIGO stage IB, she underwent surgery and adjuvant vaginal brachytherapy. Following recurrence eight years later, multiple systemic therapies were administered, including lenvatinib plus pembrolizumab, platinum-based chemotherapy and trastuzumab deruxtecan. After further progression, capivasertib plus fulvestrant was initiated as a biomarker-guided treatment approach. OUTCOME: After three months, CT restaging showed marked partial remission of nodal, hepatic, and pulmonary metastases, accompanied by a decline in tumor marker levels. Restaging after six months revealed a mixed response with hepatic progression, corresponding to a duration of response of three months and a progression-free survival (PFS) of six months. Following subsequent treatment with abemaciclib plus letrozole, the patient died approximately nine months after initiation of capivasertib plus fulvestrant. CONCLUSION: This case supports further investigation of combined endocrine and AKT-targeted therapy in heavily pretreated NSMP EC and highlights the potential of biomarker-guided treatment strategies in PTEN-mutated, HR-positive tumors.",
+      "authors": [
+        "Triendl P",
+        "Steger K",
+        "Leitner K",
+        "Wieser V",
+        "Ebner C",
+        "Feroz B",
+        "Schnaiter S",
+        "Deisl P",
+        "Alkatout I",
+        "Tsibulak I"
+      ],
+      "venue": "Gynecologic oncology reports",
+      "date": "2026-12-07",
+      "doi": "10.1016/j.gore.2026.102271",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217368/",
+      "score": 4.5,
+      "categories": [
+        "Targeted Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "This case supports further investigation of combined endocrine and AKT-targeted therapy in heavily pretreated NSMP EC and highlights the potential of biomarker-guided treatment strategies in PTEN-mutated, HR-positive tumors."
+    },
+    {
+      "id": "nct:NCT08008975",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "MIL62 in Generalized Myasthenia Gravis",
+      "abstract": "This study evaluates the efficacy and safety of MIL62 versus placebo, both with background standard therapy, in adults with AChR-antibody-positive or MuSK-antibody-positive generalized myasthenia gravis (gMG).",
+      "authors": [
+        "Beijing Mabworks Biotech Co., Ltd."
+      ],
+      "venue": "Beijing Mabworks Biotech Co., Ltd.",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08008975",
+      "phases": [
+        "Phase 3"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Generalized Myasthenia Gravis"
+      ],
+      "interventions": [
+        "MIL62",
+        "Placebo"
+      ],
+      "score": 4.0,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [],
+      "summary": "This study evaluates the efficacy and safety of MIL62 versus placebo, both with background standard therapy, in adults with AChR-antibody-positive or MuSK-antibody-positive generalized myasthenia gravis (gMG)."
+    },
+    {
+      "id": "europepmc:PPR:PPR1397976",
+      "source": "Europe PMC",
+      "type": "preprint",
+      "title": "PRAME-Targeting TCR mimic CAR T cells Demonstrate Anti-Leukemia Efficacy in Preclinical Patient-Derived Models of Acute Myeloid Leukemia",
+      "abstract": "PRAME, Preferentially Expressed Antigen in Melanoma, is a cancer-testes antigen aberrantly expressed in acute myeloid leukemia (AML) without expression in normal hematopoietic cells, making it an ideal immunotherapeutic target. PRAME is an intracellular antigen traditionally inaccessible to targeting by CAR T cells; however, utilizing a novel PRAME-targeting TCR mimic CAR T cell which incorporates a TCR mimic antibody that recognizes the PRAME/HLA-A2*01 peptide:MHC complex on the cell surface, PRAME can be effectively targeted on the cell surface. To evaluate efficacy in clinically relevant patient-derived xenograft (PDX) models of high-risk AML, we established in vivo models derived from patients with KMT2A-rearranged AML and CBFA2T3::GLIS2 AML, both highly refractory subtypes of AML. Treatment with PRAME TCR mimic CAR T cells led to eradication of leukemia in these highly aggressive PDX models. This study demonstrates preclinical efficacy of PRAME TCR mimic CAR T cells without risk of target-dependent hematopoietic toxicity providing support for translation to clinical trial.",
+      "authors": [
+        "Kirkey DC",
+        "Hylkema T",
+        "Blankenfeld M",
+        "Hawkins G",
+        "Lira I",
+        "McKay CN",
+        "Peplinski JH",
+        "Ries RE",
+        "Loeb A",
+        "Pardo L",
+        "Loken MR",
+        "Loeb KR",
+        "Le Q",
+        "Quintarelli C",
+        "Scheinberg D",
+        "Liu C",
+        "Locatelli F",
+        "Meshinchi S"
+      ],
+      "venue": "bioRxiv",
+      "date": "2026-12-18",
+      "doi": "10.64898/2026.12.17.774909",
+      "url": "https://doi.org/10.64898/2026.12.17.774909",
+      "score": 4.0,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Leukemia",
+        "Melanoma"
+      ],
+      "summary": "PRAME, Preferentially Expressed Antigen in Melanoma, is a cancer-testes antigen aberrantly expressed in acute myeloid leukemia (AML) without expression in normal hematopoietic cells, making it an ideal immunotherapeutic target."
+    },
+    {
+      "id": "pubmed:43205649",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Adjuvant Durvalumab with or without Tremelimumab in Renal Cell Carcinoma: The RAMPART Trial.",
+      "abstract": "BACKGROUND: Adjuvant immunotherapy is recommended for selected patients with high-risk renal cell carcinoma (RCC) following nephrectomy. We explored the efficacy of durvalumab alone or in combination with tremelimumab. METHODS: RAMPART was an open label, investigator-initiated, phase III trial for patients with resected RCC at intermediate or high risk of recurrence by Leibovich score, or with metastatic disease resected within 6-24 months after nephrectomy. Participants were randomly assigned to durvalumab plus tremelimumab, durvalumab monotherapy or active monitoring. Durvalumab (1500 mg) was administered 4-weekly up to 13 cycles; tremelimumab (75 mg) was administered with the first two durvalumab doses. The primary endpoint was disease free survival (DFS), assessed using a prespecified hierarchical testing strategy. Prespecified subgroup analyses were performed according to recurrence risk. RESULTS: 790 participants underwent randomisation to durvalumab plus tremelimumab (n=225), durvalumab monotherapy (n=225), or active monitoring (n=340). Durvalumab plus tremelimumab improved DFS compared with active monitoring (hazard ratio [HR], 0.65; 95% confidence interval [CI], 0.45 to 0.93; one-sided P=0.009). DFS benefit was observed among participants at higher risk of recurrence (HR, 0.52; 95% CI, 0.34 to 0.80) but not among those at intermediate risk (HR, 1.19; 95% CI, 0.61 to 2.32). Durvalumab monotherapy did not improve DFS (HR, 0.74; 95% CI, 0.53 to 1.04). Grade 3-5 adverse events occurred in 41%, 30% and 9% of participants in each arm; treatment-related deaths occurred in 2 and 1 participants in the combination and monotherapy arms respectively. CONCLUSIONS: Durvalumab plus tremelimumab improved DFS compared with active monitoring in participants with resected RCC, with the greatest benefit observed in those at higher risk of recurrence. Durvalumab monotherapy did not meet the pre-specified efficacy threshold.",
+      "authors": [
+        "Larkin J",
+        "Powles T",
+        "Frangou E",
+        "Stewart GD",
+        "Albiges L",
+        "Davis ID",
+        "Stockler MR",
+        "Suarez C",
+        "Venugopal B",
+        "Nathan P",
+        "Bex A",
+        "Gedye C",
+        "Harrison DJ",
+        "Eisen T",
+        "Choueiri TK",
+        "O'Carrigan B",
+        "Griffiths R",
+        "Waddell T",
+        "Brown JE",
+        "Boleti E",
+        "Plant H",
+        "Rush H",
+        "Oza B",
+        "Merrick S",
+        "Patel G",
+        "Choodari-Oskooei B",
+        "Parmar M",
+        "Meade A"
+      ],
+      "venue": "Annals of oncology : official journal of the European Society for Medical Oncology",
+      "date": "2026-12-17",
+      "doi": "10.1016/j.annonc.2026.12.004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205649/",
+      "score": 4.0,
+      "categories": [
+        "Immunotherapy"
+      ],
+      "cancer_types": [
+        "Kidney"
+      ],
+      "summary": "Durvalumab plus tremelimumab improved DFS compared with active monitoring in participants with resected RCC, with the greatest benefit observed in those at higher risk of recurrence. Durvalumab monotherapy did not meet the pre-specified efficacy threshold."
+    },
+    {
+      "id": "pubmed:43203339",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Targeting RAD51 enhances MLN4924 efficacy and promotes STING-associated immune signaling in acute myeloid leukemia.",
+      "abstract": "The NEDD8-activating enzyme inhibitor MLN4924 (pevonedistat) has shown preclinical activity in acute myeloid leukemia (AML), but failed to improve outcomes in the phase III PANTHER trial. Identifying MLN4924-induced adaptive survival mechanisms may guide rational combination strategies. Here, integrated transcriptomic and proteomic analyses identify upregulation of the recombinase RAD51 as part of a homologous recombination-associated response to MLN4924 in AML cells. Genetic and pharmacologic inhibition of RAD51 is used to assess whether RAD51 inhibition enhances MLN4924 sensitivity, and anti-leukemic activity and immune phenotypes are examined in cell line-derived and human peripheral blood mononuclear cell (PBMC)-reconstituted xenograft models. RAD51 knockdown enhances MLN4924 sensitivity, while pharmacologic RAD51 inhibition with RI-1 synergizes with MLN4924 to reduce cell viability, increase apoptosis, induce cell-cycle arrest, and increase DNA damage. The combination activates cGAS-STING signaling, induces a type I interferon-associated transcriptional program, and increases programmed death-ligand 1 (PD-L1) expression. Interferon alpha and beta receptor subunit 1 (IFNAR1) blockade attenuates treatment-induced PD-L1 upregulation. In vivo, MLN4924/RI-1 suppresses tumor growth more effectively than either monotherapy and increases intratumoral T-cell infiltration and cytotoxic features in PBMC-reconstituted xenografts. These immune effects are markedly attenuated in STING-deficient tumors. The combination also reduces bone marrow leukemia burden in a disseminated model. Together, these findings indicate that RAD51 inhibition enhances the anti-leukemic activity of MLN4924 and is associated with increased DNA damage and STING-associated immune signaling in preclinical AML models.",
+      "authors": [
+        "Zhu Y",
+        "Tang X",
+        "Wu G",
+        "Wang Y",
+        "Guo Y",
+        "Zhang Y",
+        "Liang H",
+        "Wang K",
+        "Liu B"
+      ],
+      "venue": "Acta biochimica et biophysica Sinica",
+      "date": "2026-12-16",
+      "doi": "10.3724/abbs.2026215",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203339/",
+      "score": 4.0,
+      "categories": [
+        "Immunotherapy",
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Leukemia"
+      ],
+      "summary": "The NEDD8-activating enzyme inhibitor MLN4924 (pevonedistat) has shown preclinical activity in acute myeloid leukemia (AML), but failed to improve outcomes in the phase III PANTHER trial. Identifying MLN4924-induced adaptive survival mechanisms may guide rational combination strategies."
+    },
+    {
+      "id": "pubmed:43190474",
+      "source": "PubMed",
+      "type": "publication",
+      "title": "Tumor-derived UCHL1 promotes tolerogenic DC maturation and crosstalk with Tregs to suppress antitumor immunity.",
+      "abstract": "Although immune checkpoint blockade therapies have revolutionized cancer treatment, many patients fail to respond, highlighting the need to identify predictive biomarkers and target mechanisms that limit treatment efficacy. Here, we investigated the mechanisms underlying resistance to atezolizumab plus bevacizumab (Atezo/Bev) therapy in advanced hepatocellular carcinoma (HCC). We profiled tumor ecosystems using scRNA-seq and mass cytometry by time-of-flight from a cohort of patients with advanced HCC receiving Atezo/Bev, integrating these data with external single-cell datasets. Tumor cells upregulated ubiquitin C-terminal hydrolase L1 (UCHL1), which subverted immune surveillance by driving conventional DC transformation into mature DCs enriched in immunoregulatory molecules (mregDCs) and promoting mregDC and Treg cell crosstalk, thereby restraining CD8+ T cell antitumor immunity. Mechanistically, UCHL1 enhanced glycolysis and lactate accumulation by stabilizing HIF-1α, which promoted SREBP2 activation and nuclear translocation in DCs, inducing tolerogenic maturation. Genetic ablation or pharmacological inhibition of UCHL1 reduced mregDC and Treg accumulation, safeguarding antitumor immunity and sensitizing mouse models to Atezo/Bev therapy. Furthermore, pretreatment plasma UCHL1 levels predicted clinical response to Atezo/Bev therapy in a phase III HCC trial. UCHL1 drives immunotherapy resistance through mregDC-mediated immune suppression, making it a viable therapeutic target and predictive biomarker for Atezo/Bev treatment in HCC.",
+      "authors": [
+        "Zhao Y",
+        "Xu W",
+        "Xie P",
+        "Yu M",
+        "Yu Q",
+        "Guo L",
+        "Zhang B",
+        "Wang Z",
+        "Xiao Y",
+        "Xu Y",
+        "Hung MC",
+        "Zhou B",
+        "Sun H",
+        "Ye Q",
+        "Li H"
+      ],
+      "venue": "The Journal of clinical investigation",
+      "date": "2026-12-15",
+      "doi": "10.1172/JCI205400",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190474/",
+      "score": 4.0,
+      "categories": [
+        "Immunotherapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Liver"
+      ],
+      "summary": "Although immune checkpoint blockade therapies have revolutionized cancer treatment, many patients fail to respond, highlighting the need to identify predictive biomarkers and target mechanisms that limit treatment efficacy. Here, we investigated the mechanisms underlying resistance to atezolizumab plus bevacizumab (Atezo/Bev) therapy in advanced hepatocellular carcinoma (HCC)."
+    },
+    {
+      "id": "nct:NCT08008832",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Chemotherapy Plus Metastasis Ablation vs Chemotherapy Alone for Pancreatic Cancer With Liver Metastases",
+      "abstract": "Pancreatic cancer that has spread to the liver is usually treated with chemotherapy alone, and most patients survive less than one year. Some studies suggest that adding local treatments, such as ablation (destroying liver tumors with heat or cold) and, when possible, surgery, to chemotherapy may help patients live longer. This is a randomized clinical trial for patients with pancreatic cancer that has spread only to the liver (no more than 5 liver tumors, each 3 cm or smaller) and that has stayed stable or shrunk after 2 cycles of first-line chemotherapy. Participants will be randomly assigned (like a coin flip, 1:1) to one of two groups: * Group A: chemotherapy alone, continuing the same regimen. * Group B: chemotherapy plus local treatment of the liver tumors with microwave ablation or cryoablation (assigned randomly). For participants in Group B, imaging and surgical eligibility assessments are performed every 8 weeks (±7 days) from randomization. At each assessment, conversion surgery may be considered after multidisciplinary review if the predefined resectability criteria are met. The main purpose of this study is to find out whether adding local treatment to chemotherapy helps patients live longer, measured by the 18-month survival rate. The study will also compare tumor control, response to treatment, quality of life, treatment costs, and side effects between the two groups. About 108 patients will take part at three hospitals in China.After treatment, participants are followed approximately every 3 months, up to 24 months after randomization.",
+      "authors": [
+        "Shanghai Zhongshan Hospital"
+      ],
+      "venue": "Shanghai Zhongshan Hospital",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08008832",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Pancreatic Cancer Metastatic to Liver"
+      ],
+      "interventions": [
+        "Systemic chemotherapy alone",
+        "Microwave Ablation",
+        "Cryoablation",
+        "Radical Resection"
+      ],
+      "score": 3.5,
+      "categories": [
+        "Other"
+      ],
+      "cancer_types": [
+        "Pancreatic",
+        "Liver"
+      ],
+      "summary": "Pancreatic cancer that has spread to the liver is usually treated with chemotherapy alone, and most patients survive less than one year. Some studies suggest that adding local treatments, such as ablation (destroying liver tumors with heat or cold) and, when possible, surgery, to chemotherapy may help patients live longer."
+    },
+    {
+      "id": "nct:NCT08006960",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Local Therapy Plus Systemic Therapy Versus Systemic Therapy in Oligoprogressive Metastatic Breast Cancer",
+      "abstract": "This is a prospective, multicenter, multi-cohort, randomized, controlled phase II platform study. It aims to evaluate the efficacy and safety of local therapy to oligoprogressive lesions plus continuation of the original systemic therapy versus direct switch to standard next-line therapy in patients with pan-subtype (HR+/HER2-, HER2+, TNBC) oligoprogressive metastatic breast cancer. The primary endpoint is PFS (time from randomization to progression on next-line therapy or death).",
+      "authors": [
+        "Fudan University"
+      ],
+      "venue": "Fudan University",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08006960",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "Breast Neoplasms",
+        "Metastatic Breast Cancer",
+        "Oligoprogression"
+      ],
+      "interventions": [
+        "CDK4/6 inhibitor",
+        "Radiation Therapy",
+        "Standard Next-line Systemic Therapy"
+      ],
+      "score": 3.5,
+      "categories": [
+        "Targeted Therapy",
+        "Radiotherapy & Radiopharmaceuticals"
+      ],
+      "cancer_types": [
+        "Breast"
+      ],
+      "summary": "This is a prospective, multicenter, multi-cohort, randomized, controlled phase II platform study. It aims to evaluate the efficacy and safety of local therapy to oligoprogressive lesions plus continuation of the original systemic therapy versus direct switch to standard next-line therapy in patients with pan-subtype (HR+/HER2-, HER2+, TNBC) oligoprogressive metastatic breast cancer."
+    },
+    {
+      "id": "nct:NCT08004464",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "TRIuMMpH Trial: Immunotherapy After Autologous Transplant in High-Risk Newly Diagnosed Multiple Myeloma (BMT CTN 2304)",
+      "abstract": "This is a randomized, Phase II study with 222 participants with high-risk Multiple Myeloma who will undergo hematopoietic cell transplant (auto-HCT) and will receive either CAR T-cell with another medication or standard of care treatment. The goal of the study is to determine if the CAR T-cell treatments with the medications prolong disease relapse better than standard of care.",
+      "authors": [
+        "Medical College of Wisconsin"
+      ],
+      "venue": "Medical College of Wisconsin",
+      "date": "2026-12-21",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08004464",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "High-Risk Newly Diagnosed Multiple Myeloma (NDMM)"
+      ],
+      "interventions": [
+        "Ciltacabtagene Autoleucel",
+        "Talquetamab",
+        "Daratumumab",
+        "Lenalidomide",
+        "bortezomib",
+        "Dexamethasone",
+        "Leukapheresis",
+        "Lenalidomide"
+      ],
+      "score": 3.5,
+      "categories": [
+        "Immunotherapy",
+        "Cell Therapy",
+        "Early Detection & Diagnostics"
+      ],
+      "cancer_types": [
+        "Myeloma"
+      ],
+      "summary": "This is a randomized, Phase II study with 222 participants with high-risk Multiple Myeloma who will undergo hematopoietic cell transplant (auto-HCT) and will receive either CAR T-cell with another medication or standard of care treatment. The goal of the study is to determine if the CAR T-cell treatments with the medications prolong disease relapse better than standard of care."
+    },
+    {
+      "id": "nct:NCT08006661",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "Efficacy and Safety of Trastuzumab Rezetecan for HER2-Expressing (IHC ≥1+) Cerebral High-Grade Glioma After Failure of Standard Therapy: A Single-Arm Phase II Study",
+      "abstract": "This is a single-center, prospective phase II clinical trial. A total of 40 patients with high-grade glioma with HER2 expression (IHC ≥1+) who have failed standard therapy and meet the eligibility criteria are planned to be enrolled. Eligible patients will receive Trastuzumab rezetecan (4.8 mg/kg; a fixed dose of 408 mg will be given for patients with body weight ≥85 kg; intravenous infusion on Day 1, every 3 weeks). Treatment will continue until any of the following occurs: disease progression, intolerable toxicity, withdrawal of informed consent, voluntary withdrawal from the study, or other reasons specified in the protocol.",
+      "authors": [
+        "Jinghai Wan"
+      ],
+      "venue": "Jinghai Wan",
+      "date": "2026-12-22",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT08006661",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Not Yet Recruiting",
+      "conditions": [
+        "High-grade Glioma"
+      ],
+      "interventions": [
+        "Trastuzumab Rezetecan (SHR-A1811)"
+      ],
+      "score": 3.25,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Brain"
+      ],
+      "summary": "This is a single-center, prospective phase II clinical trial. A total of 40 patients with high-grade glioma with HER2 expression (IHC ≥1+) who have failed standard therapy and meet the eligibility criteria are planned to be enrolled. Eligible patients will receive Trastuzumab rezetecan (4.8 mg/kg; a fixed dose of 408 mg will be given for patients with body weight ≥85 kg; intravenous infusion on Day 1, every 3 weeks)."
+    },
+    {
+      "id": "nct:NCT07993986",
+      "source": "ClinicalTrials.gov",
+      "type": "clinical_trial",
+      "title": "A Phase II Study of HLX22 Plus Trastuzumab With or Without Chemotherapy in Advanced/Metastatic HER2-Positive Colorectal Cancer",
+      "abstract": "This is an open-label, multicenter, Phase II study divided into two parts, with approximately 180 participants in total (about 90 participants in each part, assigned to 3 cohorts based on HER2 expression levels. The goal of this clinical trial is to learn if HLX22 combined with trastuzumab, with or without chemotherapy (CAPOX), works to treat advanced unresectable or metastatic HER2-positive colorectal cancer. It will also learn about the safety of these treatments. Part 1 (First-line treatment): Participants will receive HLX22 plus trastuzumab and chemotherapy (CAPOX). Part 2 (Later-line treatment): Participants will receive HLX22 plus trastuzumab.",
+      "authors": [
+        "Shanghai Henlius Biotech"
+      ],
+      "venue": "Shanghai Henlius Biotech",
+      "date": "2026-12-15",
+      "doi": "",
+      "url": "https://clinicaltrials.gov/study/NCT07993986",
+      "phases": [
+        "Phase 2"
+      ],
+      "status": "Recruiting",
+      "conditions": [
+        "CRC"
+      ],
+      "interventions": [
+        "HLC22+Trastuzumab＋Chemo",
+        "HLX22+Trastuzumab"
+      ],
+      "score": 3.25,
+      "categories": [
+        "Targeted Therapy"
+      ],
+      "cancer_types": [
+        "Colorectal"
+      ],
+      "summary": "This is an open-label, multicenter, Phase II study divided into two parts, with approximately 180 participants in total (about 90 participants in each part, assigned to 3 cohorts based on HER2 expression levels. The goal of this clinical trial is to learn if HLX22 combined with trastuzumab, with or without chemotherapy (CAPOX), works to treat advanced unresectable or metastatic HER2-positive colorectal cancer."
+    }
+  ]
 }
