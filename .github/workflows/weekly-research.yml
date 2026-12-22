@@ -54,24 +54,10 @@ jobs:
       - name: Run research agent
         if: github.event_name != 'push'
         env:
-          RENDER_SERVICE_URL: ${{ secrets.RENDER_SERVICE_URL }}
-          RENDER_REFRESH_TOKEN: ${{ secrets.RENDER_REFRESH_TOKEN }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
-        run: |
-          if [ -n "$RENDER_SERVICE_URL" ] && [ -n "$RENDER_REFRESH_TOKEN" ]; then
-            echo "Asking the Render web service to run the research agent..."
-            if curl -fsS --retry 3 --retry-delay 30 --retry-all-errors --max-time 900 \
-                 -X POST --oauth2-bearer "$RENDER_REFRESH_TOKEN" \
-                 "${RENDER_SERVICE_URL%/}/api/refresh" -o /tmp/results.json \
-               && python -m agent --validate /tmp/results.json; then
-              mv /tmp/results.json docs/data/results.json
-              exit 0
-            fi
-            echo "::warning::Render refresh failed; running the agent directly in this workflow."
-          fi
-          python -m agent --output docs/data/results.json
+        run: python -m agent --output docs/data/results.json
 
       - name: Commit results
         if: github.event_name != 'push'

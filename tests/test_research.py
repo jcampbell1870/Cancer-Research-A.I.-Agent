@@ -159,13 +159,11 @@ def test_ai_failure_falls_back(monkeypatch):
     assert "reviewed" in results["overview"]
 
 
-def test_save_and_load_results(tmp_path):
+def test_save_results(tmp_path):
     path = tmp_path / "nested" / "results.json"
     data = {"generated_at": "2026-10-05T23:00:00+00:00", "findings": []}
     research.save_results(data, str(path))
-    assert research.load_results(str(path)) == data
-    assert research.is_valid_results(data)
-    assert not research.is_valid_results({"findings": "nope"})
+    assert json.loads(path.read_text(encoding="utf-8")) == data
 
 
 def test_extractive_summary_truncates():

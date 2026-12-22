@@ -96,16 +96,3 @@ def save_results(results: dict[str, Any], path: str) -> None:
         if os.path.exists(tmp):
             os.remove(tmp)
         raise
-
-
-def load_results(path: str) -> dict[str, Any] | None:
-    try:
-        with open(path, encoding="utf-8") as handle:
-            return json.load(handle)
-    except (OSError, ValueError):
-        return None
-
-
-def is_valid_results(data: Any) -> bool:
-    return (isinstance(data, dict) and isinstance(data.get("findings"), list)
-            and isinstance(data.get("generated_at"), str))
